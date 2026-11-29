@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "d521b90fbf4552bc178eadc0c1ad6e5be0d2f99f2f0f4510ac6f1e87cd5f9b9c",
+  "key": "repo/ftuna-oss/5.3.0.10/aarch64/github.com/sailfishos/gcc/libgo-devel-13.5.0-3.20261002164208.111.5.3.0.10.aarch64.rpm",
+  "name": "libgo-devel",
+  "rpm_version": "13.5.0",
+  "release": "3.20261002164208.111.5.3.0.10",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos/gcc",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

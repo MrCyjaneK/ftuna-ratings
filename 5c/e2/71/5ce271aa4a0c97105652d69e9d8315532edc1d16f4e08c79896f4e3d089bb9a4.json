@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "5ce271aa4a0c97105652d69e9d8315532edc1d16f4e08c79896f4e3d089bb9a4",
+  "key": "repo/ftuna-oss/5.1.0.11/aarch64/github.com/golang/go/go1_26/golang-26-1.26.10-0.20261020012611.65388.5.1.0.11.aarch64.rpm",
+  "name": "golang-26",
+  "rpm_version": "1.26.10",
+  "release": "0.20261020012611.65388.5.1.0.11",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/golang/go/go1_26",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

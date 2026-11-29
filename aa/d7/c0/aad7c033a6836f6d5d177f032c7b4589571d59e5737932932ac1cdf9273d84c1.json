@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "aad7c033a6836f6d5d177f032c7b4589571d59e5737932932ac1cdf9273d84c1",
+  "key": "repo/ftuna-oss/5.1.0.11/aarch64/github.com/cisco/openh264/openh264-debuginfo-2.3.1-0.20220921005844.5185.5.1.0.11.aarch64.rpm",
+  "name": "openh264-debuginfo",
+  "rpm_version": "2.3.1",
+  "release": "0.20220921005844.5185.5.1.0.11",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/cisco/openh264",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

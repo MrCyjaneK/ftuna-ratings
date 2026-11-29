@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "f59ad6b7210bd6b0607053adcabcefbfb697584cde41a5d0cc10bb59b1dfa426",
+  "key": "repo/ftuna-oss/5.3.0.10/aarch64/github.com/sailfishos/gcc/libgo-static-13.5.0-3.20261002164208.111.5.3.0.10.aarch64.rpm",
+  "name": "libgo-static",
+  "rpm_version": "13.5.0",
+  "release": "3.20261002164208.111.5.3.0.10",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos/gcc",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
