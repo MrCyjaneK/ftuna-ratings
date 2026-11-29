@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "add42423e0d924db9b9d2c28685b4609778934dd80f37dfc90651507e94fae16",
+  "key": "chum/5.1_aarch64/aarch64/harbour-osmscout-debugsource-3.2-1.26.1.bso.aarch64.rpm",
+  "name": "harbour-osmscout-debugsource",
+  "rpm_version": "3.2",
+  "release": "1.26.1.bso",
+  "arch": "aarch64",
+  "issues": []
+}

@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "8efaf14fd4985f62878a97be8b5ba75f5de78f3890aeb3b72d3a1d5e83baab48",
+  "key": "chum/5.1_i486/i486/harbour-osmscout-debugsource-3.2-1.26.1.bso.i486.rpm",
+  "name": "harbour-osmscout-debugsource",
+  "rpm_version": "3.2",
+  "release": "1.26.1.bso",
+  "arch": "i486",
+  "issues": []
+}

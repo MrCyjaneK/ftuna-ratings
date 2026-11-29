@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "6fb3c4f96f9bcb4d9c24269cd6d07f951397674a8f214b47891c5348cb9a737d",
+  "key": "chum/5.1_armv7hl/armv7hl/harbour-osmscout-debugsource-3.2-1.26.1.bso.armv7hl.rpm",
+  "name": "harbour-osmscout-debugsource",
+  "rpm_version": "3.2",
+  "release": "1.26.1.bso",
+  "arch": "armv7hl",
+  "issues": []
+}
