@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "0a42d3109b45a3a96e06ca42459b6ddb544130ed910d9ed273180844ea182017",
+  "key": "repo/ftuna-oss/5.2.0.22/aarch64/github.com/golang/go/go/golang-1.27.3-0.20261020012606.66999.5.2.0.22.aarch64.rpm",
+  "name": "golang",
+  "rpm_version": "1.27.3",
+  "release": "0.20261020012606.66999.5.2.0.22",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/golang/go/go",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

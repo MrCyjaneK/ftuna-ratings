@@ -1,0 +1,25 @@
+{
+  "version": 7,
+  "sha256": "9a9547636b82e83bb6ed04c2823ed7771af0e3230dc2a2838db92932e9558445",
+  "key": "repo/ftuna-oss/5.2.0.22/aarch64/github.com/mrcyjanek/ftuna-client/ftuna-0.1.0-6.20261114214301.2.5.2.0.22.aarch64.rpm",
+  "name": "ftuna",
+  "rpm_version": "0.1.0",
+  "release": "6.20261114214301.2.5.2.0.22",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/ftuna.desktop",
+      "code": "sailjail.disabled",
+      "detail": "Sandboxing=Disabled",
+      "color": "yellow"
+    },
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/ftuna-client",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
