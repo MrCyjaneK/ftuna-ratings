@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "9c7886035ef72bad1775e480bb5e152fa315783c5e37da5d403511c6285f7c6b",
+  "key": "repo/ftuna-oss/5.1.0.11/i486/github.com/abseil/abseil-cpp/abseil-cpp-20210324.2-0.20210601145249.694.5.1.0.11.i486.rpm",
+  "name": "abseil-cpp",
+  "rpm_version": "20210324.2",
+  "release": "0.20210601145249.694.5.1.0.11",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/abseil/abseil-cpp",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

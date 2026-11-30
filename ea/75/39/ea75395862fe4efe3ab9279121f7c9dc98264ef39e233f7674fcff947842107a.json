@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "ea75395862fe4efe3ab9279121f7c9dc98264ef39e233f7674fcff947842107a",
+  "key": "repo/ftuna-oss/5.1.0.11/aarch64/github.com/tdlib/td/tdlib-1.8.68-1.20261008210252.18203.5.1.0.11.aarch64.rpm",
+  "name": "tdlib",
+  "rpm_version": "1.8.68",
+  "release": "1.20261008210252.18203.5.1.0.11",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/tdlib/td",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "dd68abf9f2a1ae63828ecaf8a36f04fd783afa49408d3b167d7409257d62094d",
+  "key": "repo/ftuna-oss/5.1.0.11/i486/github.com/sailfishos/gcc/gcc-go-debuginfo-13.5.0-3.20261002164208.111.5.1.0.11.i486.rpm",
+  "name": "gcc-go-debuginfo",
+  "rpm_version": "13.5.0",
+  "release": "3.20261002164208.111.5.1.0.11",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos/gcc",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
