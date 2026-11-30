@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "a05e0a956764bf09e4753cf43154ff2f4d6fc2bd4ddb0a51a872451968a656c7",
+  "key": "repo/ftuna-oss/5.2.0.22/armv7hl/github.com/abseil/abseil-cpp/abseil-cpp-20210324.2-0.20210601145249.694.5.2.0.22.armv7hl.rpm",
+  "name": "abseil-cpp",
+  "rpm_version": "20210324.2",
+  "release": "0.20210601145249.694.5.2.0.22",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/abseil/abseil-cpp",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

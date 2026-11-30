@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "ce4fa92630ee5b0a514630482d933c54d2f787ea0b79d34b3bd965f333161160",
+  "key": "repo/ftuna-oss/5.2.0.22/i486/github.com/cisco/openh264/openh264-debuginfo-2.3.1-0.20220921005844.5185.5.2.0.22.i486.rpm",
+  "name": "openh264-debuginfo",
+  "rpm_version": "2.3.1",
+  "release": "0.20220921005844.5185.5.2.0.22",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/cisco/openh264",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
