@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "590e369095c20c6e51244ae9b5e67700be9a4a1072de4770bcf2b61b864ac3d0",
+  "key": "repo/ftuna-oss/5.3.0.10/aarch64/github.com/davea42/libdwarf-code/libdwarf-devel-0.7.0-0.20230519225153.3693.5.3.0.10.aarch64.rpm",
+  "name": "libdwarf-devel",
+  "rpm_version": "0.7.0",
+  "release": "0.20230519225153.3693.5.3.0.10",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/davea42/libdwarf-code",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
