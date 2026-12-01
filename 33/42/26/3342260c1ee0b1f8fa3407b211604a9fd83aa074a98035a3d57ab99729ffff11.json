@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "3342260c1ee0b1f8fa3407b211604a9fd83aa074a98035a3d57ab99729ffff11",
+  "key": "repo/ftuna-oss/5.1.0.11/i486/github.com/golang/go/go1_22/golang-22-1.22.12-0.20250204163949.59030.5.1.0.11.i486.rpm",
+  "name": "golang-22",
+  "rpm_version": "1.22.12",
+  "release": "0.20250204163949.59030.5.1.0.11",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/golang/go/go1_22",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

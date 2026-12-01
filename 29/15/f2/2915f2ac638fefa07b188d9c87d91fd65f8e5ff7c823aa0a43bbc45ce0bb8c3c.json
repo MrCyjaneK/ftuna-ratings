@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "2915f2ac638fefa07b188d9c87d91fd65f8e5ff7c823aa0a43bbc45ce0bb8c3c",
+  "key": "repo/ftuna-oss/5.3.0.10/armv7hl/github.com/golang/go/go1_21/golang-21-1.21.13-0.20240806173908.57389.5.3.0.10.armv7hl.rpm",
+  "name": "golang-21",
+  "rpm_version": "1.21.13",
+  "release": "0.20240806173908.57389.5.3.0.10",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/golang/go/go1_21",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

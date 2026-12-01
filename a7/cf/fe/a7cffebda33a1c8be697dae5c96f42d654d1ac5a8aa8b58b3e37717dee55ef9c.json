@@ -1,0 +1,25 @@
+{
+  "version": 7,
+  "sha256": "a7cffebda33a1c8be697dae5c96f42d654d1ac5a8aa8b58b3e37717dee55ef9c",
+  "key": "repo/ftuna-oss/5.3.0.10/armv7hl/github.com/sailfishos/gcc/libgo-13.5.0-3.20261002164208.111.5.3.0.10.armv7hl.rpm",
+  "name": "libgo",
+  "rpm_version": "13.5.0",
+  "release": "3.20261002164208.111.5.3.0.10",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "hooks",
+      "path": "/etc/ld.so.conf.d/gccgo.conf",
+      "code": "hooks.linker",
+      "detail": "mode 0100644 user root group root",
+      "color": "red"
+    },
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos/gcc",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
