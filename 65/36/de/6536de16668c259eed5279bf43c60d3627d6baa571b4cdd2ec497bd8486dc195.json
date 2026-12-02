@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "6536de16668c259eed5279bf43c60d3627d6baa571b4cdd2ec497bd8486dc195",
+  "key": "repo/ftuna-oss/5.2.0.22/i486/github.com/sailfishos/gcc/gcc-go-13.5.0-3.20261002164208.111.5.2.0.22.i486.rpm",
+  "name": "gcc-go",
+  "rpm_version": "13.5.0",
+  "release": "3.20261002164208.111.5.2.0.22",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos/gcc",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

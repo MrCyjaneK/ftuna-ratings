@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "a90325a19933166f7edb69a2657841eef465c372d7b2d42a3204379b9e971039",
+  "key": "repo/ftuna-oss/5.2.0.22/i486/github.com/sailfishos/gcc/libgo-devel-13.5.0-3.20261002164208.111.5.2.0.22.i486.rpm",
+  "name": "libgo-devel",
+  "rpm_version": "13.5.0",
+  "release": "3.20261002164208.111.5.2.0.22",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos/gcc",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

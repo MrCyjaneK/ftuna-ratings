@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "cddba9108fe1c0aa8e76f71e260acb118a26ceee63de030f318681abbb2fca6d",
+  "key": "repo/ftuna-oss/5.2.0.22/armv7hl/github.com/golang/go/go1_22/golang-22-1.22.12-0.20250204163949.59030.5.2.0.22.armv7hl.rpm",
+  "name": "golang-22",
+  "rpm_version": "1.22.12",
+  "release": "0.20250204163949.59030.5.2.0.22",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/golang/go/go1_22",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
