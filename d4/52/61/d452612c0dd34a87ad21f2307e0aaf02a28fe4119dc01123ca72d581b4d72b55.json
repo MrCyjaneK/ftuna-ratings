@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "d452612c0dd34a87ad21f2307e0aaf02a28fe4119dc01123ca72d581b4d72b55",
+  "key": "repo/ftuna-oss/5.2.0.22/aarch64/github.com/mrcyjanek/flutter-sailfishos/flutter-sfos-3.44.0/flutter-sfos-3.44.0-3.44.0-8.20261203180727.22.5.2.0.22.aarch64.rpm",
+  "name": "flutter-sfos-3.44.0",
+  "rpm_version": "3.44.0",
+  "release": "8.20261203180727.22.5.2.0.22",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/flutter-sailfishos/flutter-sfos-3.44.0",
+      "code": "ftuna.built",
+      "detail": "unknown",
+      "color": "yellow"
+    }
+  ]
+}
