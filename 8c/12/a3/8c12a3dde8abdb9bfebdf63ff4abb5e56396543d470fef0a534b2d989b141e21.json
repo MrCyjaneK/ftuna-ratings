@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "8c12a3dde8abdb9bfebdf63ff4abb5e56396543d470fef0a534b2d989b141e21",
+  "key": "repo/ftuna-oss/5.2.0.22/armv7hl/github.com/mrcyjanek/cargadgetd/cargadgetd-debugsource-0.1-18.20261129190253.12.5.2.0.22.armv7hl.rpm",
+  "name": "cargadgetd-debugsource",
+  "rpm_version": "0.1",
+  "release": "18.20261129190253.12.5.2.0.22",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/cargadgetd",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "0ba125fcbd87a457db051fccb0d75a00fc8f60076188927ac54651049fe9c284",
+  "key": "repo/ftuna-oss/5.2.0.22/i486/github.com/mrcyjanek/cargadgetd/cargadgetd-debugsource-0.1-18.20261129190253.12.5.2.0.22.i486.rpm",
+  "name": "cargadgetd-debugsource",
+  "rpm_version": "0.1",
+  "release": "18.20261129190253.12.5.2.0.22",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/cargadgetd",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
