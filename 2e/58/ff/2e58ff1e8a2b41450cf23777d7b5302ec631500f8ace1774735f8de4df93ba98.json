@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "2e58ff1e8a2b41450cf23777d7b5302ec631500f8ace1774735f8de4df93ba98",
+  "key": "repo/ftuna-oss/5.2.0.22/armv7hl/github.com/mrcyjanek/cargadgetd_app_area/cargadgetd-plugin-area-0.0.1-2.20261204214631.1.5.2.0.22.armv7hl.rpm",
+  "name": "cargadgetd-plugin-area",
+  "rpm_version": "0.0.1",
+  "release": "2.20261204214631.1.5.2.0.22",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/cargadgetd_app_area",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
