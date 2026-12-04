@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "02bc23a30ec749c9e5d111f3a0d25e4276e3e87f687110b5987de2e8c66c7f23",
+  "key": "repo/ftuna-oss/5.2.0.22/aarch64/github.com/mrcyjanek/cargadgetd_app_area/cargadgetd-plugin-area-debuginfo-0.0.1-2.20261204214631.1.5.2.0.22.aarch64.rpm",
+  "name": "cargadgetd-plugin-area-debuginfo",
+  "rpm_version": "0.0.1",
+  "release": "2.20261204214631.1.5.2.0.22",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/cargadgetd_app_area",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
