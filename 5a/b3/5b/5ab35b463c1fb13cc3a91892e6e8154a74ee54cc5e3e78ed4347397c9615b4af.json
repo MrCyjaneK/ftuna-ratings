@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "5ab35b463c1fb13cc3a91892e6e8154a74ee54cc5e3e78ed4347397c9615b4af",
+  "key": "repo/ftuna-oss/5.2.0.22/armv7hl/github.com/mrcyjanek/cargadgetd_app_music/cargadgetd-plugin-music-0.0.1-1.20261204214933.3.5.2.0.22.armv7hl.rpm",
+  "name": "cargadgetd-plugin-music",
+  "rpm_version": "0.0.1",
+  "release": "1.20261204214933.3.5.2.0.22",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/cargadgetd_app_music",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
