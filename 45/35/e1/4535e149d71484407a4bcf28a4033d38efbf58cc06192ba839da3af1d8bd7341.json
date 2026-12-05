@@ -1,0 +1,32 @@
+{
+  "version": 7,
+  "sha256": "4535e149d71484407a4bcf28a4033d38efbf58cc06192ba839da3af1d8bd7341",
+  "key": "repo/ftuna-oss/5.2.0.22/aarch64/github.com/ozzi-/sensible-volume-control/sensible-volume-control-1.1.0-1.20261205180008.4.5.2.0.22.noarch.rpm",
+  "name": "sensible-volume-control",
+  "rpm_version": "1.1.0",
+  "release": "1.20261205180008.4.5.2.0.22",
+  "arch": "noarch",
+  "issues": [
+    {
+      "module": "scriptlet",
+      "path": "%post",
+      "code": "scriptlet",
+      "detail": "user=root program=/bin/sh body=if [ -f /usr/share/sensible-volume-control/apply.sh ]; then; sh /usr/share/sensible-volume-control/apply.sh \u003e/dev/null 2\u003e\u00261 || true; fi",
+      "color": "red"
+    },
+    {
+      "module": "scriptlet",
+      "path": "%preun",
+      "code": "scriptlet",
+      "detail": "user=root program=/bin/sh body=if [ \"$1\" = \"0\" ]; then; if [ -f /usr/share/sensible-volume-control/restore.sh ]; then; sh /usr/share/sensible-volume-control/restore.sh \u003e/dev/null 2\u003e\u00261 || true",
+      "color": "red"
+    },
+    {
+      "module": "ftuna",
+      "path": "github.com/ozzi-/sensible-volume-control",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
