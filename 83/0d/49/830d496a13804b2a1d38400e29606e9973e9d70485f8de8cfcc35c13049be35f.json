@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "830d496a13804b2a1d38400e29606e9973e9d70485f8de8cfcc35c13049be35f",
+  "key": "chum/5.1_i486/i486/harbour-shakkikello-debugsource-1.0.0-1.1.1.bso.i486.rpm",
+  "name": "harbour-shakkikello-debugsource",
+  "rpm_version": "1.0.0",
+  "release": "1.1.1.bso",
+  "arch": "i486",
+  "issues": []
+}

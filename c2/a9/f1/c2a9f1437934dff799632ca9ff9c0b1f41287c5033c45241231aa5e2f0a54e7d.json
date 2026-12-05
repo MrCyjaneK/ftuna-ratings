@@ -1,0 +1,25 @@
+{
+  "version": 7,
+  "sha256": "c2a9f1437934dff799632ca9ff9c0b1f41287c5033c45241231aa5e2f0a54e7d",
+  "key": "chum/5.2_i486/i486/harbour-shakkikello-1.0.0-1.1.1.bso.i486.rpm",
+  "name": "harbour-shakkikello",
+  "rpm_version": "1.0.0",
+  "release": "1.1.1.bso",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/harbour-shakkikello.desktop",
+      "code": "sailjail.permission",
+      "detail": "Documents",
+      "color": "gray"
+    },
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/harbour-shakkikello.desktop",
+      "code": "sailjail.permission",
+      "detail": "Internet",
+      "color": "gray"
+    }
+  ]
+}

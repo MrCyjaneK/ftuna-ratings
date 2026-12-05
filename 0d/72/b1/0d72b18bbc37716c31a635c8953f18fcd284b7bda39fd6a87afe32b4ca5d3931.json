@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "0d72b18bbc37716c31a635c8953f18fcd284b7bda39fd6a87afe32b4ca5d3931",
+  "key": "chum/5.1_aarch64/aarch64/harbour-shakkikello-debugsource-1.0.0-1.1.1.bso.aarch64.rpm",
+  "name": "harbour-shakkikello-debugsource",
+  "rpm_version": "1.0.0",
+  "release": "1.1.1.bso",
+  "arch": "aarch64",
+  "issues": []
+}

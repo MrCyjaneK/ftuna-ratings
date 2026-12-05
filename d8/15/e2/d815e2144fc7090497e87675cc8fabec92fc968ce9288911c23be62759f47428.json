@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "d815e2144fc7090497e87675cc8fabec92fc968ce9288911c23be62759f47428",
+  "key": "chum/5.1_armv7hl/armv7hl/harbour-shakkikello-debuginfo-1.0.0-1.1.1.bso.armv7hl.rpm",
+  "name": "harbour-shakkikello-debuginfo",
+  "rpm_version": "1.0.0",
+  "release": "1.1.1.bso",
+  "arch": "armv7hl",
+  "issues": []
+}
