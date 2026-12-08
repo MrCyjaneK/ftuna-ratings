@@ -1,0 +1,39 @@
+{
+  "version": 7,
+  "sha256": "3c4905edb398738fcafd8e18e2ab7923fa43b1f6a9f1ec691df12bcd364e3845",
+  "key": "repo/ftuna-oss/5.2.0.22/i486/github.com/mrcyjanek/ftuna-client/ftuna-0.1.0-6.20261206152036.5.5.2.0.22.i486.rpm",
+  "name": "ftuna",
+  "rpm_version": "0.1.0",
+  "release": "6.20261206152036.5.5.2.0.22",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "dbus",
+      "path": "/usr/share/dbus-1/system-services/eu.ftuna.Helper.service",
+      "code": "dbus.service",
+      "detail": "scope=system user=root exec=/bin/false systemd=ftuna-helper.service",
+      "color": "red"
+    },
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/ftuna.desktop",
+      "code": "sailjail.disabled",
+      "detail": "Sandboxing=Disabled",
+      "color": "yellow"
+    },
+    {
+      "module": "systemd",
+      "path": "/usr/lib/systemd/system/ftuna-helper.service",
+      "code": "systemd.service",
+      "detail": "scope=system user=root group=root exec=/usr/libexec/ftuna-helper sandbox=none",
+      "color": "red"
+    },
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/ftuna-client",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

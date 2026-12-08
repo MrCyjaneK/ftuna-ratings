@@ -1,0 +1,39 @@
+{
+  "version": 7,
+  "sha256": "41ed1bb566af36b68d4bb63319c3e7d6c613f806d98bfe5aac24c3aeaac40bdb",
+  "key": "repo/ftuna-oss/5.2.0.22/armv7hl/github.com/mrcyjanek/ftuna-client/ftuna-0.1.0-6.20261206152036.5.5.2.0.22.armv7hl.rpm",
+  "name": "ftuna",
+  "rpm_version": "0.1.0",
+  "release": "6.20261206152036.5.5.2.0.22",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "dbus",
+      "path": "/usr/share/dbus-1/system-services/eu.ftuna.Helper.service",
+      "code": "dbus.service",
+      "detail": "scope=system user=root exec=/bin/false systemd=ftuna-helper.service",
+      "color": "red"
+    },
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/ftuna.desktop",
+      "code": "sailjail.disabled",
+      "detail": "Sandboxing=Disabled",
+      "color": "yellow"
+    },
+    {
+      "module": "systemd",
+      "path": "/usr/lib/systemd/system/ftuna-helper.service",
+      "code": "systemd.service",
+      "detail": "scope=system user=root group=root exec=/usr/libexec/ftuna-helper sandbox=none",
+      "color": "red"
+    },
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/ftuna-client",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

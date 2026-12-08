@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "465daf53aafd5a84da10bde685fe6496c654010b57af8c24941f85809168f276",
+  "key": "repo/ftuna-oss/5.2.0.22/i486/github.com/mrcyjanek/ftuna-client/ftuna-debuginfo-0.1.0-6.20261206152036.5.5.2.0.22.i486.rpm",
+  "name": "ftuna-debuginfo",
+  "rpm_version": "0.1.0",
+  "release": "6.20261206152036.5.5.2.0.22",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/ftuna-client",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "3d63adf832d61018f2c82493883bd27a61626377be6bf55c86628e5671ff0f14",
+  "key": "repo/ftuna-oss/5.2.0.22/armv7hl/github.com/michal-szczepaniak/picoplayer/picoplayer-debuginfo-1.6.0-1.20260604015001.42.5.2.0.22.armv7hl.rpm",
+  "name": "picoplayer-debuginfo",
+  "rpm_version": "1.6.0",
+  "release": "1.20260604015001.42.5.2.0.22",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/michal-szczepaniak/picoplayer",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

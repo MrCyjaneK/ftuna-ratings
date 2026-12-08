@@ -1,0 +1,25 @@
+{
+  "version": 7,
+  "sha256": "cbd8025729b1ae181b81a6de79c5e1580016205de61b2d094b06a694fe4967c4",
+  "key": "repo/ftuna-oss/5.2.0.22/i486/github.com/michal-szczepaniak/picoplayer/picoplayer-1.6.0-1.20260604015001.42.5.2.0.22.i486.rpm",
+  "name": "picoplayer",
+  "rpm_version": "1.6.0",
+  "release": "1.20260604015001.42.5.2.0.22",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/picoplayer.desktop",
+      "code": "sailjail.disabled",
+      "detail": "Sandboxing=Disabled",
+      "color": "yellow"
+    },
+    {
+      "module": "ftuna",
+      "path": "github.com/michal-szczepaniak/picoplayer",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

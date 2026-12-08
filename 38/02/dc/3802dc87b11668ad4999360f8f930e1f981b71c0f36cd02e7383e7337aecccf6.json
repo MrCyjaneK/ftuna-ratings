@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "3802dc87b11668ad4999360f8f930e1f981b71c0f36cd02e7383e7337aecccf6",
+  "key": "repo/ftuna-oss/5.2.0.22/armv7hl/github.com/mrcyjanek/ftuna-client/ftuna-debugsource-0.1.0-6.20261206152036.5.5.2.0.22.armv7hl.rpm",
+  "name": "ftuna-debugsource",
+  "rpm_version": "0.1.0",
+  "release": "6.20261206152036.5.5.2.0.22",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/ftuna-client",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
