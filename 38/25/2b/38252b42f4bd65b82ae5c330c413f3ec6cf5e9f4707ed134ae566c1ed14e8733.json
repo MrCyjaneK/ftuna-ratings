@@ -1,0 +1,32 @@
+{
+  "version": 7,
+  "sha256": "38252b42f4bd65b82ae5c330c413f3ec6cf5e9f4707ed134ae566c1ed14e8733",
+  "key": "repo/ftuna-oss/5.2.0.22/aarch64/github.com/mrcyjanek/plezy/plezy-2.26.0-2.20261208163555.4153.5.2.0.22.aarch64.rpm",
+  "name": "plezy",
+  "rpm_version": "2.26.0",
+  "release": "2.20261208163555.4153.5.2.0.22",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/plezy.desktop",
+      "code": "sailjail.disabled",
+      "detail": "Sandboxing=Disabled",
+      "color": "yellow"
+    },
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/plezy",
+      "code": "ftuna.built",
+      "detail": "online",
+      "color": "red"
+    },
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/plezy",
+      "code": "ftuna.network",
+      "detail": "online",
+      "color": "red"
+    }
+  ]
+}

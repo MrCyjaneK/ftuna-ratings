@@ -1,0 +1,25 @@
+{
+  "version": 7,
+  "sha256": "3cb96833e6d64ad22fdaed7a71e8c10e50cab312de1b4f79900501758e866190",
+  "key": "repo/ftuna-oss/5.2.0.22/aarch64/github.com/mrcyjanek/plezy/plezy-debuginfo-2.26.0-2.20261208163555.4153.5.2.0.22.aarch64.rpm",
+  "name": "plezy-debuginfo",
+  "rpm_version": "2.26.0",
+  "release": "2.20261208163555.4153.5.2.0.22",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/plezy",
+      "code": "ftuna.built",
+      "detail": "online",
+      "color": "red"
+    },
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/plezy",
+      "code": "ftuna.network",
+      "detail": "online",
+      "color": "red"
+    }
+  ]
+}

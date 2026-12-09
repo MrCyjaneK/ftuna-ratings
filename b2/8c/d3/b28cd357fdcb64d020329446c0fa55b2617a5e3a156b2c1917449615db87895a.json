@@ -1,0 +1,25 @@
+{
+  "version": 7,
+  "sha256": "b28cd357fdcb64d020329446c0fa55b2617a5e3a156b2c1917449615db87895a",
+  "key": "repo/ftuna-oss/5.2.0.22/aarch64/github.com/mrcyjanek/monero_c/monero/libmonero-wallet2-api-c-0.18.0-1.20261208215603.449.5.2.0.22.aarch64.rpm",
+  "name": "libmonero-wallet2-api-c",
+  "rpm_version": "0.18.0",
+  "release": "1.20261208215603.449.5.2.0.22",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/monero_c/monero",
+      "code": "ftuna.built",
+      "detail": "hooks",
+      "color": "red"
+    },
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/monero_c/monero",
+      "code": "ftuna.image",
+      "detail": "15-simplybs.sh",
+      "color": "red"
+    }
+  ]
+}
