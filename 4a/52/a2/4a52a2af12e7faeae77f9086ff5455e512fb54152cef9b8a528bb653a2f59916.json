@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "4a52a2af12e7faeae77f9086ff5455e512fb54152cef9b8a528bb653a2f59916",
+  "key": "repo/ftuna-oss/5.2.0.22/aarch64/github.com/mrcyjanek/flutter_daemon/flutter-daemon-sailjail-0.0.1-1.20261210142127.20.5.2.0.22.noarch.rpm",
+  "name": "flutter-daemon-sailjail",
+  "rpm_version": "0.0.1",
+  "release": "1.20261210142127.20.5.2.0.22",
+  "arch": "noarch",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/flutter_daemon",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
