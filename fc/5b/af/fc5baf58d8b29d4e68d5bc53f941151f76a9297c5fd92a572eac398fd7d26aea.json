@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "fc5baf58d8b29d4e68d5bc53f941151f76a9297c5fd92a572eac398fd7d26aea",
+  "key": "repo/ftuna-oss/5.2.0.22/i486/github.com/mrcyjanek/s_see_geo/space-module-geo-debugsource-0.1-1.20261207145723.2.5.2.0.22.i486.rpm",
+  "name": "space-module-geo-debugsource",
+  "rpm_version": "0.1",
+  "release": "1.20261207145723.2.5.2.0.22",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/s_see_geo",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
