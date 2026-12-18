@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "af7e15aaeb0c7aa230d76bbe22dd0c9afb65dbee3456d4c01d73fe5f4955eda3",
+  "key": "repo/ftuna-oss/5.2.0.22/aarch64/github.com/mrcyjanek/s_see_ears/space-module-ears-0.1-1.20261207143959.3.5.2.0.22.aarch64.rpm",
+  "name": "space-module-ears",
+  "rpm_version": "0.1",
+  "release": "1.20261207143959.3.5.2.0.22",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/s_see_ears",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

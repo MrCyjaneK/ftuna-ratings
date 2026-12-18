@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "1418c5c8aa5100a4b7652aea4f7efd7f73ea51ad9edaf751ea02076a5b585032",
+  "key": "chum/5.2_aarch64/aarch64/harbour-openhab-debuginfo-0.5-1.1.1.bso.aarch64.rpm",
+  "name": "harbour-openhab-debuginfo",
+  "rpm_version": "0.5",
+  "release": "1.1.1.bso",
+  "arch": "aarch64",
+  "issues": []
+}

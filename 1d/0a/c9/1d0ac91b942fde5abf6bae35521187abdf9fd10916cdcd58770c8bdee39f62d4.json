@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "1d0ac91b942fde5abf6bae35521187abdf9fd10916cdcd58770c8bdee39f62d4",
+  "key": "chum/5.2_armv7hl/noarch/supertuxkart-data-1.5-1.1.1.bso.noarch.rpm",
+  "name": "supertuxkart-data",
+  "rpm_version": "1.5",
+  "release": "1.1.1.bso",
+  "arch": "noarch",
+  "issues": [
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/supertuxkart-data-link.desktop",
+      "code": "sailjail.absent",
+      "detail": "no [X-Sailjail] section",
+      "color": "yellow"
+    }
+  ]
+}

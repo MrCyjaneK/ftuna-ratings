@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "888b19628f6494eea2616aa76f49407877744fd5d0d921b1ca5f7c6e5041c548",
+  "key": "chum/5.2_armv7hl/armv7hl/harbour-sailcast-debugsource-1.7.2+main.20261216035638.1.g2415c86-1.1.1.bso.armv7hl.rpm",
+  "name": "harbour-sailcast-debugsource",
+  "rpm_version": "1.7.2+main.20261216035638.1.g2415c86",
+  "release": "1.1.1.bso",
+  "arch": "armv7hl",
+  "issues": []
+}

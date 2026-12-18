@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "6a5da08d4537fffd84203a2598efb87a890f7c0eb32df31a40bc68f470489795",
+  "key": "chum/5.2_armv7hl/armv7hl/harbour-tooterb-debugsource-1.7.2-1.45.1.bso.armv7hl.rpm",
+  "name": "harbour-tooterb-debugsource",
+  "rpm_version": "1.7.2",
+  "release": "1.45.1.bso",
+  "arch": "armv7hl",
+  "issues": []
+}

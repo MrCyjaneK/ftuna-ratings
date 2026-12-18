@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "63ae71f05d8e04b4ea743e809b11df08dc5853db0f9d338798d5c26e2b35c9f2",
+  "key": "chum/5.2_aarch64/aarch64/harbour-tooterb-debuginfo-1.7.2-1.45.1.bso.aarch64.rpm",
+  "name": "harbour-tooterb-debuginfo",
+  "rpm_version": "1.7.2",
+  "release": "1.45.1.bso",
+  "arch": "aarch64",
+  "issues": []
+}

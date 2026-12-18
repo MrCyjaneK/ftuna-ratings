@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "b1d15f9b6be68ef58fa416da9be43223a6acc885802cbd44162dfbb941e554da",
+  "key": "chum/5.1_i486/i486/harbour-openhab-debuginfo-0.5-1.1.1.bso.i486.rpm",
+  "name": "harbour-openhab-debuginfo",
+  "rpm_version": "0.5",
+  "release": "1.1.1.bso",
+  "arch": "i486",
+  "issues": []
+}

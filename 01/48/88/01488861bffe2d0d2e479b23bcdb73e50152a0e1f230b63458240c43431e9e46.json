@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "01488861bffe2d0d2e479b23bcdb73e50152a0e1f230b63458240c43431e9e46",
+  "key": "chum/5.2_armv7hl/noarch/supertuxkart-data-fonts-1.5+git5-1.1.1.bso.noarch.rpm",
+  "name": "supertuxkart-data-fonts",
+  "rpm_version": "1.5+git5",
+  "release": "1.1.1.bso",
+  "arch": "noarch",
+  "issues": []
+}

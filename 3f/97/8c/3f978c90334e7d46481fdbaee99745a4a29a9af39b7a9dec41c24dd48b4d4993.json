@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "3f978c90334e7d46481fdbaee99745a4a29a9af39b7a9dec41c24dd48b4d4993",
+  "key": "chum/5.2_i486/noarch/supertuxkart-data-tracks-1.5-1.1.1.bso.noarch.rpm",
+  "name": "supertuxkart-data-tracks",
+  "rpm_version": "1.5",
+  "release": "1.1.1.bso",
+  "arch": "noarch",
+  "issues": []
+}

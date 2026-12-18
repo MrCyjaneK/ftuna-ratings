@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "951af9f08f3d023d829815858b285a7480a3422ba18631ef981c0e644ac8b807",
+  "key": "chum/5.2_i486/i486/harbour-tooterb-debuginfo-1.7.2-1.45.1.bso.i486.rpm",
+  "name": "harbour-tooterb-debuginfo",
+  "rpm_version": "1.7.2",
+  "release": "1.45.1.bso",
+  "arch": "i486",
+  "issues": []
+}

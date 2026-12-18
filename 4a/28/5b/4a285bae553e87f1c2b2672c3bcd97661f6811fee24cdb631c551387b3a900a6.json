@@ -1,0 +1,32 @@
+{
+  "version": 7,
+  "sha256": "4a285bae553e87f1c2b2672c3bcd97661f6811fee24cdb631c551387b3a900a6",
+  "key": "chum/5.2_armv7hl/armv7hl/supertuxkart-1.5+git5-1.1.1.bso.armv7hl.rpm",
+  "name": "supertuxkart",
+  "rpm_version": "1.5+git5",
+  "release": "1.1.1.bso",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/supertuxkart.desktop",
+      "code": "sailjail.permission",
+      "detail": "Audio",
+      "color": "gray"
+    },
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/supertuxkart.desktop",
+      "code": "sailjail.permission",
+      "detail": "Internet",
+      "color": "gray"
+    },
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/supertuxkart.desktop",
+      "code": "sailjail.permission",
+      "detail": "Sensors",
+      "color": "gray"
+    }
+  ]
+}

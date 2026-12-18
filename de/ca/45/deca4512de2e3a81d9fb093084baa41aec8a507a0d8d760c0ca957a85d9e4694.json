@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "deca4512de2e3a81d9fb093084baa41aec8a507a0d8d760c0ca957a85d9e4694",
+  "key": "chum/5.2_i486/i486/supertuxkart-debuginfo-1.5+git5-1.1.1.bso.i486.rpm",
+  "name": "supertuxkart-debuginfo",
+  "rpm_version": "1.5+git5",
+  "release": "1.1.1.bso",
+  "arch": "i486",
+  "issues": []
+}

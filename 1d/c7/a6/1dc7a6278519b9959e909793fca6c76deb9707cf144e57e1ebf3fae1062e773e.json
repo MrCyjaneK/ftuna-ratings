@@ -1,0 +1,25 @@
+{
+  "version": 7,
+  "sha256": "1dc7a6278519b9959e909793fca6c76deb9707cf144e57e1ebf3fae1062e773e",
+  "key": "repo/ftuna-oss/5.2.0.22/aarch64/github.com/mrcyjanek/s_see_archive/space-module-archive-debuginfo-0.1-1.20261207133451.2.5.2.0.22.aarch64.rpm",
+  "name": "space-module-archive-debuginfo",
+  "rpm_version": "0.1",
+  "release": "1.20261207133451.2.5.2.0.22",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/s_see_archive",
+      "code": "ftuna.built",
+      "detail": "online",
+      "color": "red"
+    },
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/s_see_archive",
+      "code": "ftuna.network",
+      "detail": "online",
+      "color": "red"
+    }
+  ]
+}

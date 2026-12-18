@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "e60c56c3fee06abd813e311fc351b24515d408089980b58876ceae4e02707440",
+  "key": "chum/5.2_aarch64/noarch/supertuxkart-data-music-1.5-1.1.1.bso.noarch.rpm",
+  "name": "supertuxkart-data-music",
+  "rpm_version": "1.5",
+  "release": "1.1.1.bso",
+  "arch": "noarch",
+  "issues": []
+}

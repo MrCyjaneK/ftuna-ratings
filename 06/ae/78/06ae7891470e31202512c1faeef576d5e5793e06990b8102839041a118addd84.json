@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "06ae7891470e31202512c1faeef576d5e5793e06990b8102839041a118addd84",
+  "key": "chum/5.2_armv7hl/armv7hl/harbour-openhab-debuginfo-0.5-1.1.1.bso.armv7hl.rpm",
+  "name": "harbour-openhab-debuginfo",
+  "rpm_version": "0.5",
+  "release": "1.1.1.bso",
+  "arch": "armv7hl",
+  "issues": []
+}

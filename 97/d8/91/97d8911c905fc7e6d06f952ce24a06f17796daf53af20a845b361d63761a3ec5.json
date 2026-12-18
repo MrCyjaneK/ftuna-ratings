@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "97d8911c905fc7e6d06f952ce24a06f17796daf53af20a845b361d63761a3ec5",
+  "key": "chum/5.1_armv7hl/armv7hl/supertuxkart-debugsource-1.5+git5-1.1.1.bso.armv7hl.rpm",
+  "name": "supertuxkart-debugsource",
+  "rpm_version": "1.5+git5",
+  "release": "1.1.1.bso",
+  "arch": "armv7hl",
+  "issues": []
+}

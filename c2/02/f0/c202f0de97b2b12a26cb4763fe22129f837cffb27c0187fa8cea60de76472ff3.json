@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "c202f0de97b2b12a26cb4763fe22129f837cffb27c0187fa8cea60de76472ff3",
+  "key": "chum/5.1_i486/i486/harbour-sailcast-debuginfo-1.7.2+main.20261216035638.1.g2415c86-1.1.1.bso.i486.rpm",
+  "name": "harbour-sailcast-debuginfo",
+  "rpm_version": "1.7.2+main.20261216035638.1.g2415c86",
+  "release": "1.1.1.bso",
+  "arch": "i486",
+  "issues": []
+}

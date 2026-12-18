@@ -1,0 +1,32 @@
+{
+  "version": 7,
+  "sha256": "c91e7b718cdb87268ddfceb7009c0aa669fa0542faf61304aaa93f654d08ffad",
+  "key": "chum/5.1_i486/i486/supertuxkart-1.5+git5-1.1.1.bso.i486.rpm",
+  "name": "supertuxkart",
+  "rpm_version": "1.5+git5",
+  "release": "1.1.1.bso",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/supertuxkart.desktop",
+      "code": "sailjail.permission",
+      "detail": "Audio",
+      "color": "gray"
+    },
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/supertuxkart.desktop",
+      "code": "sailjail.permission",
+      "detail": "Internet",
+      "color": "gray"
+    },
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/supertuxkart.desktop",
+      "code": "sailjail.permission",
+      "detail": "Sensors",
+      "color": "gray"
+    }
+  ]
+}

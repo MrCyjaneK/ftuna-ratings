@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "6b1245c5aef88b504bf0639bd410cc19b50942a431dbd607af0e5f2d651034ca",
+  "key": "repo/ftuna-oss/5.2.0.22/aarch64/github.com/mrcyjanek/s_see_eyes/space-module-eyes-0.1-1.20261207145522.8.5.2.0.22.aarch64.rpm",
+  "name": "space-module-eyes",
+  "rpm_version": "0.1",
+  "release": "1.20261207145522.8.5.2.0.22",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/s_see_eyes",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

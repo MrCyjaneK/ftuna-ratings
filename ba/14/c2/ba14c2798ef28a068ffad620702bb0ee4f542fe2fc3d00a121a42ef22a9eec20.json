@@ -1,0 +1,25 @@
+{
+  "version": 7,
+  "sha256": "ba14c2798ef28a068ffad620702bb0ee4f542fe2fc3d00a121a42ef22a9eec20",
+  "key": "chum/5.1_armv7hl/armv7hl/harbour-openhab-0.5-1.1.1.bso.armv7hl.rpm",
+  "name": "harbour-openhab",
+  "rpm_version": "0.5",
+  "release": "1.1.1.bso",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/harbour-openhab.desktop",
+      "code": "sailjail.permission",
+      "detail": "Internet",
+      "color": "gray"
+    },
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/harbour-openhab.desktop",
+      "code": "sailjail.permission",
+      "detail": "NFC",
+      "color": "gray"
+    }
+  ]
+}
