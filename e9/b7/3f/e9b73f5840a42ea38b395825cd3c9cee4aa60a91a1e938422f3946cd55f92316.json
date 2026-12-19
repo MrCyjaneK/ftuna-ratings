@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "e9b73f5840a42ea38b395825cd3c9cee4aa60a91a1e938422f3946cd55f92316",
+  "key": "repo/ftuna-oss/5.2.0.22/armv7hl/github.com/sailfishos-chum/libargon2/libargon2-tools-2019.03.26-1.20250304084355.6.5.2.0.22.armv7hl.rpm",
+  "name": "libargon2-tools",
+  "rpm_version": "2019.03.26",
+  "release": "1.20250304084355.6.5.2.0.22",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/libargon2",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

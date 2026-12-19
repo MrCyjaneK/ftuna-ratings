@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "ff8d2e616d7262eb66c761272a6b01faa1edc1c84e7f909570234a63f9f75cc8",
+  "key": "repo/ftuna-oss/5.2.0.22/i486/github.com/sailfishos-chum/libsodium/libsodium-1.0.22-1.20261009205123.16.5.2.0.22.i486.rpm",
+  "name": "libsodium",
+  "rpm_version": "1.0.22",
+  "release": "1.20261009205123.16.5.2.0.22",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/libsodium",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

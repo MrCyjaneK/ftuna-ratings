@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "c23b001166df535ca8401596a2e90212bc5d1eedc7d3140005765ab85080cc18",
+  "key": "repo/ftuna-oss/5.2.0.22/armv7hl/github.com/sailfishos-chum/libsodium/libsodium-debuginfo-1.0.22-1.20261009205123.16.5.2.0.22.armv7hl.rpm",
+  "name": "libsodium-debuginfo",
+  "rpm_version": "1.0.22",
+  "release": "1.20261009205123.16.5.2.0.22",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/libsodium",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
