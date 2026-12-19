@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "01c7205c0bcceed4f0b8dcc63d97ca7f3f120cb08c594f483f7cbe603a5b54e9",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/mrcyjanek/sshnotif/sshnotif-debuginfo-0.1-3.20261009232728.2.5.2.0.23.aarch64.rpm",
+  "name": "sshnotif-debuginfo",
+  "rpm_version": "0.1",
+  "release": "3.20261009232728.2.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/sshnotif",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

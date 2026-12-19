@@ -1,0 +1,25 @@
+{
+  "version": 7,
+  "sha256": "6093d45e7f251d770506fef33e62010f93883880cb39ca5450ea80879564fcfb",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/mrcyjanek/monero_c/wownero/libwownero-wallet2-api-c-debuginfo-0.18.0-1.20261208215603.449.5.2.0.23.aarch64.rpm",
+  "name": "libwownero-wallet2-api-c-debuginfo",
+  "rpm_version": "0.18.0",
+  "release": "1.20261208215603.449.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/monero_c/wownero",
+      "code": "ftuna.built",
+      "detail": "hooks",
+      "color": "red"
+    },
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/monero_c/wownero",
+      "code": "ftuna.image",
+      "detail": "15-simplybs.sh",
+      "color": "red"
+    }
+  ]
+}

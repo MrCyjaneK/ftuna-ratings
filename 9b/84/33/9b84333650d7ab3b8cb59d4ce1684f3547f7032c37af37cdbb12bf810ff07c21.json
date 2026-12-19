@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "9b84333650d7ab3b8cb59d4ce1684f3547f7032c37af37cdbb12bf810ff07c21",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/mrcyjanek/s_see_thumbnailer/space-module-thumbnailer-0.1-1.20261207150344.3.5.2.0.23.aarch64.rpm",
+  "name": "space-module-thumbnailer",
+  "rpm_version": "0.1",
+  "release": "1.20261207150344.3.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/s_see_thumbnailer",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

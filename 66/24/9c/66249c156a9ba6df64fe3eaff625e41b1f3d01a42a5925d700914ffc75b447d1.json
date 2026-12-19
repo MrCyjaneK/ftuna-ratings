@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "66249c156a9ba6df64fe3eaff625e41b1f3d01a42a5925d700914ffc75b447d1",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/abseil/abseil-cpp/abseil-cpp-debuginfo-20210324.2-0.20210601145249.694.5.2.0.23.aarch64.rpm",
+  "name": "abseil-cpp-debuginfo",
+  "rpm_version": "20210324.2",
+  "release": "0.20210601145249.694.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/abseil/abseil-cpp",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "cbe9b8888c269f00e101d1aac3a7fdb2cb6e63e89dd02c63662a02590dfffe39",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/sailfishos-chum/libsodium/libsodium-devel-1.0.22-1.20261009205123.16.5.2.0.23.aarch64.rpm",
+  "name": "libsodium-devel",
+  "rpm_version": "1.0.22",
+  "release": "1.20261009205123.16.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/libsodium",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

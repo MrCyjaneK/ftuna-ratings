@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "2784a2e060f51e0d4ff4158b940616ab811e33b6c5a59b527534fa93f6a29f73",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/mrcyjanek/gpspicturetagd/gpspicturetagd-debugsource-0.1-2.20261009231827.2.5.2.0.23.aarch64.rpm",
+  "name": "gpspicturetagd-debugsource",
+  "rpm_version": "0.1",
+  "release": "2.20261009231827.2.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/gpspicturetagd",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
