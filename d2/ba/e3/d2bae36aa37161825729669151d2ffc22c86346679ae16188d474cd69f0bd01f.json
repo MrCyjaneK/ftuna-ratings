@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "d2bae36aa37161825729669151d2ffc22c86346679ae16188d474cd69f0bd01f",
+  "key": "chum/5.2_aarch64/noarch/keyboard-presage-hu_HU-1.4.1-1.6.1.bso.noarch.rpm",
+  "name": "keyboard-presage-hu_HU",
+  "rpm_version": "1.4.1",
+  "release": "1.6.1.bso",
+  "arch": "noarch",
+  "issues": []
+}

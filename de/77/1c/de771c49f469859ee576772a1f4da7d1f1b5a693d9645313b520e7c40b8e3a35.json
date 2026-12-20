@@ -1,0 +1,25 @@
+{
+  "version": 7,
+  "sha256": "de771c49f469859ee576772a1f4da7d1f1b5a693d9645313b520e7c40b8e3a35",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/sailfishos-chum/ownkeepass/harbour-ownkeepass-2.1.0-1.20261011152703.837.5.2.0.23.armv7hl.rpm",
+  "name": "harbour-ownkeepass",
+  "rpm_version": "2.1.0",
+  "release": "1.20261011152703.837.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/harbour-ownkeepass.desktop",
+      "code": "sailjail.disabled",
+      "detail": "Sandboxing=Disabled",
+      "color": "yellow"
+    },
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/ownkeepass",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

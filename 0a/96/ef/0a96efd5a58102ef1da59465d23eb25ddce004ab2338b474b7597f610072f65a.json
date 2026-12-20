@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "0a96efd5a58102ef1da59465d23eb25ddce004ab2338b474b7597f610072f65a",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/sailfishos/gcc/gcc-go-debugsource-13.5.0-3.20261002164208.111.5.2.0.23.armv7hl.rpm",
+  "name": "gcc-go-debugsource",
+  "rpm_version": "13.5.0",
+  "release": "3.20261002164208.111.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos/gcc",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

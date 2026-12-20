@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "b2db3baa11f59ab4e12ca2ac6c596194e194e0867104502a96a27c5e49c34f44",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/mrcyjanek/sshnotif/sshnotif-debuginfo-0.1-3.20261009232728.2.5.2.0.23.i486.rpm",
+  "name": "sshnotif-debuginfo",
+  "rpm_version": "0.1",
+  "release": "3.20261009232728.2.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/sshnotif",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

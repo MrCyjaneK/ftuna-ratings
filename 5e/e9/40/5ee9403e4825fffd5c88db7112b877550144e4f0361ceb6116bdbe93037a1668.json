@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "5ee9403e4825fffd5c88db7112b877550144e4f0361ceb6116bdbe93037a1668",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/sailfishos/gcc/libgo-static-13.5.0-3.20261002164208.111.5.2.0.23.i486.rpm",
+  "name": "libgo-static",
+  "rpm_version": "13.5.0",
+  "release": "3.20261002164208.111.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos/gcc",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

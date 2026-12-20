@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "2c6b15c85f7d0d16363e1b48d03d910ac93fdd33e24e681bc7c09184c357b1de",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/davea42/libdwarf-code/libdwarf-debuginfo-0.7.0-0.20230519225153.3693.5.2.0.23.i486.rpm",
+  "name": "libdwarf-debuginfo",
+  "rpm_version": "0.7.0",
+  "release": "0.20230519225153.3693.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/davea42/libdwarf-code",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

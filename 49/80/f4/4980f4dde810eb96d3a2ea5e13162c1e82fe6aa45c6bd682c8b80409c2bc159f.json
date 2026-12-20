@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "4980f4dde810eb96d3a2ea5e13162c1e82fe6aa45c6bd682c8b80409c2bc159f",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/sailfishos-chum/ownkeepass/harbour-ownkeepass-debugsource-2.1.0-1.20261011152703.837.5.2.0.23.i486.rpm",
+  "name": "harbour-ownkeepass-debugsource",
+  "rpm_version": "2.1.0",
+  "release": "1.20261011152703.837.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/ownkeepass",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

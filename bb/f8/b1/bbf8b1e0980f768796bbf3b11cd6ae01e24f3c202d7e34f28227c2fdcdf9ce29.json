@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "bbf8b1e0980f768796bbf3b11cd6ae01e24f3c202d7e34f28227c2fdcdf9ce29",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/sailfishos/sailfish-components-gallery/sailfish-components-gallery-qt5-debuginfo-1.3.0-1.20261009151855.420.5.2.0.23.i486.rpm",
+  "name": "sailfish-components-gallery-qt5-debuginfo",
+  "rpm_version": "1.3.0",
+  "release": "1.20261009151855.420.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos/sailfish-components-gallery",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

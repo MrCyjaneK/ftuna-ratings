@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "8c32260321ff09324f1697d150e32100d891a7de89fb2442f83c5298a88d5962",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/michal-szczepaniak/picoplayer/picoplayer-debugsource-1.6.0-1.20260604015001.42.5.2.0.23.i486.rpm",
+  "name": "picoplayer-debugsource",
+  "rpm_version": "1.6.0",
+  "release": "1.20260604015001.42.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/michal-szczepaniak/picoplayer",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

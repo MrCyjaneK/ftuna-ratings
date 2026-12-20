@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "8e1266a786155f17113591fefeee88350a33656ba0fe2c9770f81f122572101c",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/mrcyjanek/gpspicturetagd/gpspicturetagd-debugsource-0.1-2.20261009231827.2.5.2.0.23.i486.rpm",
+  "name": "gpspicturetagd-debugsource",
+  "rpm_version": "0.1",
+  "release": "2.20261009231827.2.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/gpspicturetagd",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "37aab50a756fd95d17993963ce3e20a88fd0b39f22533d77dde5d0cca127c0f4",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/sailfishos-chum/libargon2/libargon2-debugsource-2019.03.26-1.20250304084355.6.5.2.0.23.i486.rpm",
+  "name": "libargon2-debugsource",
+  "rpm_version": "2019.03.26",
+  "release": "1.20250304084355.6.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/libargon2",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

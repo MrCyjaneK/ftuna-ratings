@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "b6f3b12bb90d600fb71305e4c68b61e576ed03ce2bfe298f82bbacce4c3b1914",
+  "key": "chum/5.1_armv7hl/armv7hl/maliit-plugin-presage-debugsource-1.4.1-1.8.1.bso.armv7hl.rpm",
+  "name": "maliit-plugin-presage-debugsource",
+  "rpm_version": "1.4.1",
+  "release": "1.8.1.bso",
+  "arch": "armv7hl",
+  "issues": []
+}

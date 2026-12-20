@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "1628481500050d4d89713360c9205378c8de7235a04dd28ad785198e6f9420b5",
+  "key": "chum/5.2_armv7hl/noarch/keyboard-presage-1.4.1-1.6.1.bso.noarch.rpm",
+  "name": "keyboard-presage",
+  "rpm_version": "1.4.1",
+  "release": "1.6.1.bso",
+  "arch": "noarch",
+  "issues": []
+}

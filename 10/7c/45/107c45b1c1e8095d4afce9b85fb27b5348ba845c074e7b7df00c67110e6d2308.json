@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "107c45b1c1e8095d4afce9b85fb27b5348ba845c074e7b7df00c67110e6d2308",
+  "key": "chum/5.2_aarch64/aarch64/maliit-plugin-presage-debugsource-1.4.1-1.8.1.bso.aarch64.rpm",
+  "name": "maliit-plugin-presage-debugsource",
+  "rpm_version": "1.4.1",
+  "release": "1.8.1.bso",
+  "arch": "aarch64",
+  "issues": []
+}

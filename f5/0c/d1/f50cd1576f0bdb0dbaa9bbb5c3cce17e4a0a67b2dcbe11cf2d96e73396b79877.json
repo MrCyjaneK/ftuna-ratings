@@ -1,0 +1,25 @@
+{
+  "version": 7,
+  "sha256": "f50cd1576f0bdb0dbaa9bbb5c3cce17e4a0a67b2dcbe11cf2d96e73396b79877",
+  "key": "chum/5.2_armv7hl/armv7hl/maliit-plugin-presage-1.4.1-1.8.1.bso.armv7hl.rpm",
+  "name": "maliit-plugin-presage",
+  "rpm_version": "1.4.1",
+  "release": "1.8.1.bso",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "scriptlet",
+      "path": "%post",
+      "code": "scriptlet",
+      "detail": "user=root program=/bin/sh body=systemctl-user restart maliit-server.service || true",
+      "color": "red"
+    },
+    {
+      "module": "scriptlet",
+      "path": "%postun",
+      "code": "scriptlet",
+      "detail": "user=root program=/bin/sh body=systemctl-user restart maliit-server.service || true",
+      "color": "red"
+    }
+  ]
+}

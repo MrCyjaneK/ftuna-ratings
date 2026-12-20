@@ -1,0 +1,25 @@
+{
+  "version": 7,
+  "sha256": "4d978f21c57bec47a0df22c25eac154e578f9ae501700c4293495c21626f439e",
+  "key": "chum/5.1_i486/i486/maliit-plugin-presage-1.4.1-1.8.1.bso.i486.rpm",
+  "name": "maliit-plugin-presage",
+  "rpm_version": "1.4.1",
+  "release": "1.8.1.bso",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "scriptlet",
+      "path": "%post",
+      "code": "scriptlet",
+      "detail": "user=root program=/bin/sh body=systemctl-user restart maliit-server.service || true",
+      "color": "red"
+    },
+    {
+      "module": "scriptlet",
+      "path": "%postun",
+      "code": "scriptlet",
+      "detail": "user=root program=/bin/sh body=systemctl-user restart maliit-server.service || true",
+      "color": "red"
+    }
+  ]
+}

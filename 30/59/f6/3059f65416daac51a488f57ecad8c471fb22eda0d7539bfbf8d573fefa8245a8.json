@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "3059f65416daac51a488f57ecad8c471fb22eda0d7539bfbf8d573fefa8245a8",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/tdlib/td/tdlib-debugsource-1.8.68-1.20261008210252.18203.5.2.0.23.i486.rpm",
+  "name": "tdlib-debugsource",
+  "rpm_version": "1.8.68",
+  "release": "1.20261008210252.18203.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/tdlib/td",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

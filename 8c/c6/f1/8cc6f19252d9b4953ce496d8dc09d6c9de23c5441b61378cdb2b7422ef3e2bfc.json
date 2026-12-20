@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "8cc6f19252d9b4953ce496d8dc09d6c9de23c5441b61378cdb2b7422ef3e2bfc",
+  "key": "chum/5.1_i486/i486/maliit-plugin-presage-debugsource-1.4.1-1.8.1.bso.i486.rpm",
+  "name": "maliit-plugin-presage-debugsource",
+  "rpm_version": "1.4.1",
+  "release": "1.8.1.bso",
+  "arch": "i486",
+  "issues": []
+}

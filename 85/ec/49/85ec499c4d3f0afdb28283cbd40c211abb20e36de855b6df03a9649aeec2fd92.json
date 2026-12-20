@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "85ec499c4d3f0afdb28283cbd40c211abb20e36de855b6df03a9649aeec2fd92",
+  "key": "chum/5.1_armv7hl/armv7hl/harbour-ferry-debugsource-0.7-1.5.1.bso.armv7hl.rpm",
+  "name": "harbour-ferry-debugsource",
+  "rpm_version": "0.7",
+  "release": "1.5.1.bso",
+  "arch": "armv7hl",
+  "issues": []
+}

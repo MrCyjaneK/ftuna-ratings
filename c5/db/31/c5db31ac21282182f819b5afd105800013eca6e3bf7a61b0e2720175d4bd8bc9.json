@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "c5db31ac21282182f819b5afd105800013eca6e3bf7a61b0e2720175d4bd8bc9",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/tdlib/td/tdlib-debugsource-1.8.68-1.20261008210252.18203.5.2.0.23.armv7hl.rpm",
+  "name": "tdlib-debugsource",
+  "rpm_version": "1.8.68",
+  "release": "1.20261008210252.18203.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/tdlib/td",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "9a4144ea05ce5f282c5210477e3322ef973b3fa383c2b8931b59e32a65a74e0a",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/cisco/openh264/libopenh264-devel-2.3.1-0.20220921005844.5185.5.2.0.23.armv7hl.rpm",
+  "name": "libopenh264-devel",
+  "rpm_version": "2.3.1",
+  "release": "0.20220921005844.5185.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/cisco/openh264",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

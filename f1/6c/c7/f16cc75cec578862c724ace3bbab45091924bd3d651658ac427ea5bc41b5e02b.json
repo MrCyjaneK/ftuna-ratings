@@ -1,0 +1,25 @@
+{
+  "version": 7,
+  "sha256": "f16cc75cec578862c724ace3bbab45091924bd3d651658ac427ea5bc41b5e02b",
+  "key": "chum/5.2_aarch64/aarch64/maliit-plugin-presage-1.4.1-1.8.1.bso.aarch64.rpm",
+  "name": "maliit-plugin-presage",
+  "rpm_version": "1.4.1",
+  "release": "1.8.1.bso",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "scriptlet",
+      "path": "%post",
+      "code": "scriptlet",
+      "detail": "user=root program=/bin/sh body=systemctl-user restart maliit-server.service || true",
+      "color": "red"
+    },
+    {
+      "module": "scriptlet",
+      "path": "%postun",
+      "code": "scriptlet",
+      "detail": "user=root program=/bin/sh body=systemctl-user restart maliit-server.service || true",
+      "color": "red"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "9ae88fd35e1028139c91d34808451611c50a8273e4fbcea91d9f2ba31b2e6709",
+  "key": "chum/5.2_aarch64/noarch/keyboard-presage-fi_FI-1.4.1-1.6.1.bso.noarch.rpm",
+  "name": "keyboard-presage-fi_FI",
+  "rpm_version": "1.4.1",
+  "release": "1.6.1.bso",
+  "arch": "noarch",
+  "issues": []
+}

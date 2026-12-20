@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "4cb93ae4a5cd7fff9665cc1cee5a967383096a94c0e20467b0eeb7890968b0ce",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/davea42/libdwarf-code/libdwarf0-0.7.0-0.20230519225153.3693.5.2.0.23.armv7hl.rpm",
+  "name": "libdwarf0",
+  "rpm_version": "0.7.0",
+  "release": "0.20230519225153.3693.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/davea42/libdwarf-code",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

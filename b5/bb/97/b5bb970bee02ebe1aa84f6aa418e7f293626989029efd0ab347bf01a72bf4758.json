@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "b5bb970bee02ebe1aa84f6aa418e7f293626989029efd0ab347bf01a72bf4758",
+  "key": "chum/5.1_i486/noarch/keyboard-presage-es_ES-1.4.1-1.6.1.bso.noarch.rpm",
+  "name": "keyboard-presage-es_ES",
+  "rpm_version": "1.4.1",
+  "release": "1.6.1.bso",
+  "arch": "noarch",
+  "issues": []
+}
