@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "683e4bd6cc46baa05722fe96d55b55d8349aa4c01e5203e547462e78a21b4d5b",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/mrcyjanek/cargadgetd_shell_basic/cargadgetd-shell-basic-debugsource-0.0.1-1.20261204220002.2.5.2.0.23.aarch64.rpm",
+  "name": "cargadgetd-shell-basic-debugsource",
+  "rpm_version": "0.0.1",
+  "release": "1.20261204220002.2.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/cargadgetd_shell_basic",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "f37cfa7823dca3a22176bb06a1225a673a5cd751dd2fb4f26914682b6f71a456",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/mrcyjanek/s_see_geo/space-module-geo-0.1-1.20261207145723.2.5.2.0.23.aarch64.rpm",
+  "name": "space-module-geo",
+  "rpm_version": "0.1",
+  "release": "1.20261207145723.2.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/s_see_geo",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

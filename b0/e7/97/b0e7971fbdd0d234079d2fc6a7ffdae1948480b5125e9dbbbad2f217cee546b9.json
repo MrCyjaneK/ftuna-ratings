@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "b0e7971fbdd0d234079d2fc6a7ffdae1948480b5125e9dbbbad2f217cee546b9",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/mrcyjanek/s_see_mock/space-module-mock-debugsource-0.1-1.20261207145758.2.5.2.0.23.aarch64.rpm",
+  "name": "space-module-mock-debugsource",
+  "rpm_version": "0.1",
+  "release": "1.20261207145758.2.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/s_see_mock",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

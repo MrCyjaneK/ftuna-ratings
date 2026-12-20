@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "de3053aee68a415b93c3644c755e2b8d3b4a4cca0c8446387b4793c6f1227808",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/mrcyjanek/cargadgetd_app_settings/cargadgetd-plugin-settings-debuginfo-0.0.1-1.20261115151420.1.5.2.0.23.aarch64.rpm",
+  "name": "cargadgetd-plugin-settings-debuginfo",
+  "rpm_version": "0.0.1",
+  "release": "1.20261115151420.1.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/cargadgetd_app_settings",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

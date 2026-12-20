@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "00d4a87aa7f76449274f4e18e60a44c5bb9126a194b249403206d2624daf38a8",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/mrcyjanek/sfos_airpods/sfos_airpods-debugsource-0.1.0-2.20261011181137.2.5.2.0.23.aarch64.rpm",
+  "name": "sfos_airpods-debugsource",
+  "rpm_version": "0.1.0",
+  "release": "2.20261011181137.2.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/sfos_airpods",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "3e098c848ddb75276e9f144646359ce9ffcdd884d558153e7a9e423000bbad1c",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/mrcyjanek/ftuna-client/ftuna-debugsource-0.1.0-6.20261206152036.5.5.2.0.23.aarch64.rpm",
+  "name": "ftuna-debugsource",
+  "rpm_version": "0.1.0",
+  "release": "6.20261206152036.5.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/ftuna-client",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
