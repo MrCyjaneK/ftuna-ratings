@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "d7b21996a23952188cdb4035dfa12b2a4abf3a1a3d83cac0d90a330f89d558ad",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/mrcyjanek/cargadgetd_shell_basic/cargadgetd-shell-basic-debuginfo-0.0.1-1.20261204220002.2.5.2.0.23.armv7hl.rpm",
+  "name": "cargadgetd-shell-basic-debuginfo",
+  "rpm_version": "0.0.1",
+  "release": "1.20261204220002.2.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/cargadgetd_shell_basic",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "4c9eafc7509e3efbf9341943bb73eda3f0d352cba1dc25f5744effc7ce8b5f63",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/mrcyjanek/cargadgetd_app_music/cargadgetd-plugin-music-0.0.1-1.20261204214933.3.5.2.0.23.i486.rpm",
+  "name": "cargadgetd-plugin-music",
+  "rpm_version": "0.0.1",
+  "release": "1.20261204214933.3.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/cargadgetd_app_music",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "ae1a54fc94b1bb50f6737b44e230b66bc4a0798a3b06b6de83642372fa7e1a2d",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/mrcyjanek/sfos_airpods/sfos_airpods-debuginfo-0.1.0-2.20261011181137.2.5.2.0.23.i486.rpm",
+  "name": "sfos_airpods-debuginfo",
+  "rpm_version": "0.1.0",
+  "release": "2.20261011181137.2.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/sfos_airpods",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

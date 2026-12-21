@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "2810bdabcdecc1a231f6f575d4c09916856136a63876d9a338c445988f77dc34",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/mrcyjanek/s_see_mock/space-module-mock-debuginfo-0.1-1.20261207145758.2.5.2.0.23.armv7hl.rpm",
+  "name": "space-module-mock-debuginfo",
+  "rpm_version": "0.1",
+  "release": "1.20261207145758.2.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/s_see_mock",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

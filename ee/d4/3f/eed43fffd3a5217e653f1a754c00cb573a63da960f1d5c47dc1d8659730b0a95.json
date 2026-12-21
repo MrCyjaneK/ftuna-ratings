@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "eed43fffd3a5217e653f1a754c00cb573a63da960f1d5c47dc1d8659730b0a95",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/mrcyjanek/cargadgetd_shell_basic/cargadgetd-shell-basic-0.0.1-1.20261204220002.2.5.2.0.23.i486.rpm",
+  "name": "cargadgetd-shell-basic",
+  "rpm_version": "0.0.1",
+  "release": "1.20261204220002.2.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/cargadgetd_shell_basic",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

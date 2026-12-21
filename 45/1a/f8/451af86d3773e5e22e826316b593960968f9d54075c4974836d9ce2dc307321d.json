@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "451af86d3773e5e22e826316b593960968f9d54075c4974836d9ce2dc307321d",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/mrcyjanek/cargadgetd_shell_neon/cargadgetd-shell-neon-0.0.1-2.20261205182641.2.5.2.0.23.i486.rpm",
+  "name": "cargadgetd-shell-neon",
+  "rpm_version": "0.0.1",
+  "release": "2.20261205182641.2.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/cargadgetd_shell_neon",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

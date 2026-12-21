@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "1d9e7360a88c335f021d9a7c92d1068d5f4bc8a7fe1368145f85f2d09576b403",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/mrcyjanek/s_see_mock/space-module-mock-0.1-1.20261207145758.2.5.2.0.23.i486.rpm",
+  "name": "space-module-mock",
+  "rpm_version": "0.1",
+  "release": "1.20261207145758.2.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/s_see_mock",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

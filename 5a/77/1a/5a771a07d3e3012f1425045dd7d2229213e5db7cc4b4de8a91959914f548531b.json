@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "5a771a07d3e3012f1425045dd7d2229213e5db7cc4b4de8a91959914f548531b",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/mrcyjanek/cargadgetd_app_sats/cargadgetd-plugin-sats-debuginfo-0.0.1-1.20261209001717.4.5.2.0.23.i486.rpm",
+  "name": "cargadgetd-plugin-sats-debuginfo",
+  "rpm_version": "0.0.1",
+  "release": "1.20261209001717.4.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/cargadgetd_app_sats",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

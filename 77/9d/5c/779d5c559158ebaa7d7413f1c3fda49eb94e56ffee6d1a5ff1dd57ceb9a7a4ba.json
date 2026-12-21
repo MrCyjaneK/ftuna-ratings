@@ -1,0 +1,25 @@
+{
+  "version": 7,
+  "sha256": "779d5c559158ebaa7d7413f1c3fda49eb94e56ffee6d1a5ff1dd57ceb9a7a4ba",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/mrcyjanek/s_see_archive/space-module-archive-debugsource-0.1-1.20261207133451.2.5.2.0.23.i486.rpm",
+  "name": "space-module-archive-debugsource",
+  "rpm_version": "0.1",
+  "release": "1.20261207133451.2.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/s_see_archive",
+      "code": "ftuna.built",
+      "detail": "online",
+      "color": "red"
+    },
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/s_see_archive",
+      "code": "ftuna.network",
+      "detail": "online",
+      "color": "red"
+    }
+  ]
+}

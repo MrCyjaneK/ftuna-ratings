@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "6d5a9d378a88b36664e8e5a719e6b24215682872dcb47b3fe952247d188a53c2",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/mrcyjanek/cargadgetd_app_phone/cargadgetd-plugin-phone-debugsource-0.0.1-3.20261204212719.2.5.2.0.23.i486.rpm",
+  "name": "cargadgetd-plugin-phone-debugsource",
+  "rpm_version": "0.0.1",
+  "release": "3.20261204212719.2.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/cargadgetd_app_phone",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

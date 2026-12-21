@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "bc284a97a32f72909194c1493459667d9cf1dbdcccdc5d9b5c8fba39980d1848",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/mrcyjanek/cargadgetd_shell_neon/cargadgetd-shell-neon-0.0.1-2.20261205182641.2.5.2.0.23.armv7hl.rpm",
+  "name": "cargadgetd-shell-neon",
+  "rpm_version": "0.0.1",
+  "release": "2.20261205182641.2.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/cargadgetd_shell_neon",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
