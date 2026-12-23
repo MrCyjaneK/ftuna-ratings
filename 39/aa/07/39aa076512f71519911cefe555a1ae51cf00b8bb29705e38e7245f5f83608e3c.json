@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "39aa076512f71519911cefe555a1ae51cf00b8bb29705e38e7245f5f83608e3c",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/rinigus/pkg-maplibre-gl-native/qmaplibregl-debuginfo-3.0.0-1.20250412082726.52.5.2.0.23.armv7hl.rpm",
+  "name": "qmaplibregl-debuginfo",
+  "rpm_version": "3.0.0",
+  "release": "1.20250412082726.52.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/rinigus/pkg-maplibre-gl-native",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

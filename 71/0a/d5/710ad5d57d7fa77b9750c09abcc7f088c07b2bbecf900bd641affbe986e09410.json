@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "710ad5d57d7fa77b9750c09abcc7f088c07b2bbecf900bd641affbe986e09410",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/sailfishos-chum/s2geometry/s2geometry-debuginfo-0.12.0-1.20260529143438.3.5.2.0.23.i486.rpm",
+  "name": "s2geometry-debuginfo",
+  "rpm_version": "0.12.0",
+  "release": "1.20260529143438.3.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/s2geometry",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
