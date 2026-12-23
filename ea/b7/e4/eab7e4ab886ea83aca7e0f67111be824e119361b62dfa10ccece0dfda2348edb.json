@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "eab7e4ab886ea83aca7e0f67111be824e119361b62dfa10ccece0dfda2348edb",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/sailfishos-chum/kyotocabinet/libkyotocabinet-devel-1.2.77-1.20220102162617.3.5.2.0.23.aarch64.rpm",
+  "name": "libkyotocabinet-devel",
+  "rpm_version": "1.2.77",
+  "release": "1.20220102162617.3.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/kyotocabinet",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

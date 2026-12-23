@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "e9751fe157ec1027a3f3adbfb5019b0ca120e997e00c0cb9be44ab593ac96816",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/sailfishos-chum/mapnik/mapnik-debuginfo-3.1.0-1.20240204120205.27.5.2.0.23.aarch64.rpm",
+  "name": "mapnik-debuginfo",
+  "rpm_version": "3.1.0",
+  "release": "1.20240204120205.27.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/mapnik",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
