@@ -1,0 +1,25 @@
+{
+  "version": 7,
+  "sha256": "4542e9f5fe911c1f18514d3552951605925abd633b952834f63337c85f0b7d62",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/mrcyjanek/sfos-maplibre-native-c/maplibre-native-c-debugsource-0.202612.5-1.20261223193437.1.5.2.0.23.aarch64.rpm",
+  "name": "maplibre-native-c-debugsource",
+  "rpm_version": "0.202612.5",
+  "release": "1.20261223193437.1.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/sfos-maplibre-native-c",
+      "code": "ftuna.built",
+      "detail": "online",
+      "color": "red"
+    },
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/sfos-maplibre-native-c",
+      "code": "ftuna.network",
+      "detail": "online",
+      "color": "red"
+    }
+  ]
+}
