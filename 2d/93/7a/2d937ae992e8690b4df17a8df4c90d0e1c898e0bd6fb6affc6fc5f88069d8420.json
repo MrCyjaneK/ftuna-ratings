@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "2d937ae992e8690b4df17a8df4c90d0e1c898e0bd6fb6affc6fc5f88069d8420",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/sailfishos-chum/proj/proj-devel-4.9.3-1.20250301093836.13.5.2.0.23.aarch64.rpm",
+  "name": "proj-devel",
+  "rpm_version": "4.9.3",
+  "release": "1.20250301093836.13.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/proj",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "2a7b315945ccb7eba43ca5e190dfa81fc21c30f669155f694ff30887906fe013",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/sailfishos-chum/oniguruma/oniguruma-libs-6.9.10-1.20250121150115.5.5.2.0.23.aarch64.rpm",
+  "name": "oniguruma-libs",
+  "rpm_version": "6.9.10",
+  "release": "1.20250121150115.5.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/oniguruma",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

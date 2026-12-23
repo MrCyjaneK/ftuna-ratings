@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "e15de75faa57b3f110bcda79da3c1d94dddeb9a482b9fda8181ad6ad30ebf7f2",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/sailfishos-chum/date/date-devel-3.0.0-4.20210322git77bd6b9.20211231175343.11.5.2.0.23.aarch64.rpm",
+  "name": "date-devel",
+  "rpm_version": "3.0.0",
+  "release": "4.20210322git77bd6b9.20211231175343.11.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/date",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
