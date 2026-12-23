@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "ec3e8e9c804f205af67b2a2af9d6b18ef34b39bebef7f77436cefb52e8ddd598",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/rinigus/pure-maps/harbour-pure-maps-debugsource-3.5.1-1.20261222211714.2937.5.2.0.23.i486.rpm",
+  "name": "harbour-pure-maps-debugsource",
+  "rpm_version": "3.5.1",
+  "release": "1.20261222211714.2937.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/rinigus/pure-maps",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

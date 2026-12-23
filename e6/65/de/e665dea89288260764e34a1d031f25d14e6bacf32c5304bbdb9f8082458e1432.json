@@ -1,0 +1,32 @@
+{
+  "version": 7,
+  "sha256": "e665dea89288260764e34a1d031f25d14e6bacf32c5304bbdb9f8082458e1432",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/rinigus/pure-maps/harbour-pure-maps-3.5.1-1.20261222211714.2937.5.2.0.23.i486.rpm",
+  "name": "harbour-pure-maps",
+  "rpm_version": "3.5.1",
+  "release": "1.20261222211714.2937.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/harbour-pure-maps-uri-handler.desktop",
+      "code": "sailjail.disabled",
+      "detail": "Sandboxing=Disabled",
+      "color": "yellow"
+    },
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/harbour-pure-maps.desktop",
+      "code": "sailjail.disabled",
+      "detail": "Sandboxing=Disabled",
+      "color": "yellow"
+    },
+    {
+      "module": "ftuna",
+      "path": "github.com/rinigus/pure-maps",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

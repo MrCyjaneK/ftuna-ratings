@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "5409a87ad6b96e87197d78e312bee527cbeeeed7db02d8a1744e97726d83b43e",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/rinigus/mapbox-gl-qml/mapboxgl-qml-debugsource-3.1.0-1.20260719094826.221.5.2.0.23.i486.rpm",
+  "name": "mapboxgl-qml-debugsource",
+  "rpm_version": "3.1.0",
+  "release": "1.20260719094826.221.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/rinigus/mapbox-gl-qml",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
