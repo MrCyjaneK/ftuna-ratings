@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "e4798d0e07600b1f0871a9103e4742735d213d0c09bdf9a1fcf6d658c96df7bf",
+  "key": "chum/5.2_i486/i486/harbour-pure-maps-debuginfo-4.0.0-1.16.1.bso.i486.rpm",
+  "name": "harbour-pure-maps-debuginfo",
+  "rpm_version": "4.0.0",
+  "release": "1.16.1.bso",
+  "arch": "i486",
+  "issues": []
+}

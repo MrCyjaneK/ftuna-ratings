@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "2be18938244328d40f9e5c36827971198ee924b8110eaf179a4941a0e78bc85e",
+  "key": "chum/5.2_aarch64/aarch64/mapboxgl-qml-debuginfo-3.2.2-1.9.1.bso.aarch64.rpm",
+  "name": "mapboxgl-qml-debuginfo",
+  "rpm_version": "3.2.2",
+  "release": "1.9.1.bso",
+  "arch": "aarch64",
+  "issues": []
+}

@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "6a326148ed24e3f2c07ed44a85cd6b785bad249e30e1cb26edaee0d71de40bd3",
+  "key": "chum/5.1_armv7hl/armv7hl/mapboxgl-qml-debugsource-3.2.2-1.9.1.bso.armv7hl.rpm",
+  "name": "mapboxgl-qml-debugsource",
+  "rpm_version": "3.2.2",
+  "release": "1.9.1.bso",
+  "arch": "armv7hl",
+  "issues": []
+}

@@ -1,0 +1,25 @@
+{
+  "version": 7,
+  "sha256": "b3ade90f0eddd2c7db986f602cd2625b9e76c12a815f8d3b38c2204ac5b47c22",
+  "key": "chum/5.2_i486/i486/harbour-pure-maps-4.0.0-1.16.1.bso.i486.rpm",
+  "name": "harbour-pure-maps",
+  "rpm_version": "4.0.0",
+  "release": "1.16.1.bso",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/harbour-pure-maps-uri-handler.desktop",
+      "code": "sailjail.disabled",
+      "detail": "Sandboxing=Disabled",
+      "color": "yellow"
+    },
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/harbour-pure-maps.desktop",
+      "code": "sailjail.disabled",
+      "detail": "Sandboxing=Disabled",
+      "color": "yellow"
+    }
+  ]
+}

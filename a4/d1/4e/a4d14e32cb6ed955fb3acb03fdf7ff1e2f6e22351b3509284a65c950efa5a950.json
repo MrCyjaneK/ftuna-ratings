@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "a4d14e32cb6ed955fb3acb03fdf7ff1e2f6e22351b3509284a65c950efa5a950",
+  "key": "chum/5.1_i486/i486/mapboxgl-qml-debugsource-3.2.2-1.9.1.bso.i486.rpm",
+  "name": "mapboxgl-qml-debugsource",
+  "rpm_version": "3.2.2",
+  "release": "1.9.1.bso",
+  "arch": "i486",
+  "issues": []
+}

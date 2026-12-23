@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "f615a1ed9163074720bd0dd3565d4f255a620a345d7732294d8cdc46aa3e4afd",
+  "key": "chum/5.2_armv7hl/armv7hl/harbour-pure-maps-debugsource-4.0.0-1.16.1.bso.armv7hl.rpm",
+  "name": "harbour-pure-maps-debugsource",
+  "rpm_version": "4.0.0",
+  "release": "1.16.1.bso",
+  "arch": "armv7hl",
+  "issues": []
+}

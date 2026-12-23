@@ -1,0 +1,32 @@
+{
+  "version": 7,
+  "sha256": "0ab72172dfd558a95bb8e94147ca1e768a210ee9fa90731a13e73e66a9a95560",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/cake-tech/cake_wallet/cake_wallet-debuginfo-6.5.4-92.20261222232445.4659.5.2.0.23.aarch64.rpm",
+  "name": "cake_wallet-debuginfo",
+  "rpm_version": "6.5.4",
+  "release": "92.20261222232445.4659.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/cake-tech/cake_wallet",
+      "code": "ftuna.built",
+      "detail": "hooks",
+      "color": "red"
+    },
+    {
+      "module": "ftuna",
+      "path": "github.com/cake-tech/cake_wallet",
+      "code": "ftuna.image",
+      "detail": "20-rust.sh",
+      "color": "red"
+    },
+    {
+      "module": "ftuna",
+      "path": "github.com/cake-tech/cake_wallet",
+      "code": "ftuna.network",
+      "detail": "online",
+      "color": "red"
+    }
+  ]
+}

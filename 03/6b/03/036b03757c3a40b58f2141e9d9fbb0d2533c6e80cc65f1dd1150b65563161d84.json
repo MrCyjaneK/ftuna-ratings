@@ -1,0 +1,88 @@
+{
+  "version": 7,
+  "sha256": "036b03757c3a40b58f2141e9d9fbb0d2533c6e80cc65f1dd1150b65563161d84",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/cake-tech/cake_wallet/cake_wallet-6.5.4-92.20261222232445.4659.5.2.0.23.aarch64.rpm",
+  "name": "cake_wallet",
+  "rpm_version": "6.5.4",
+  "release": "92.20261222232445.4659.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/cake_wallet.desktop",
+      "code": "sailjail.permission",
+      "detail": "FlutterDaemon",
+      "color": "gray"
+    },
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/cake_wallet.desktop",
+      "code": "sailjail.permission",
+      "detail": "Internet",
+      "color": "gray"
+    },
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/cake_wallet.desktop",
+      "code": "sailjail.permission",
+      "detail": "Secrets",
+      "color": "gray"
+    },
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/cake_wallet.desktop",
+      "code": "sailjail.permission",
+      "detail": "Camera",
+      "color": "gray"
+    },
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/cake_wallet.desktop",
+      "code": "sailjail.permission",
+      "detail": "Documents",
+      "color": "gray"
+    },
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/cake_wallet.desktop",
+      "code": "sailjail.permission",
+      "detail": "Downloads",
+      "color": "gray"
+    },
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/cake_wallet.desktop",
+      "code": "sailjail.permission",
+      "detail": "Pictures",
+      "color": "gray"
+    },
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/cake_wallet.desktop",
+      "code": "sailjail.permission",
+      "detail": "RemovableMedia",
+      "color": "gray"
+    },
+    {
+      "module": "ftuna",
+      "path": "github.com/cake-tech/cake_wallet",
+      "code": "ftuna.built",
+      "detail": "hooks",
+      "color": "red"
+    },
+    {
+      "module": "ftuna",
+      "path": "github.com/cake-tech/cake_wallet",
+      "code": "ftuna.image",
+      "detail": "20-rust.sh",
+      "color": "red"
+    },
+    {
+      "module": "ftuna",
+      "path": "github.com/cake-tech/cake_wallet",
+      "code": "ftuna.network",
+      "detail": "online",
+      "color": "red"
+    }
+  ]
+}

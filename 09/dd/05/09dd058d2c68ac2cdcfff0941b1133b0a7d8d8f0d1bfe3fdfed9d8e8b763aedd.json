@@ -1,0 +1,25 @@
+{
+  "version": 7,
+  "sha256": "09dd058d2c68ac2cdcfff0941b1133b0a7d8d8f0d1bfe3fdfed9d8e8b763aedd",
+  "key": "chum/5.1_aarch64/aarch64/harbour-pure-maps-4.0.0-1.16.1.bso.aarch64.rpm",
+  "name": "harbour-pure-maps",
+  "rpm_version": "4.0.0",
+  "release": "1.16.1.bso",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/harbour-pure-maps-uri-handler.desktop",
+      "code": "sailjail.disabled",
+      "detail": "Sandboxing=Disabled",
+      "color": "yellow"
+    },
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/harbour-pure-maps.desktop",
+      "code": "sailjail.disabled",
+      "detail": "Sandboxing=Disabled",
+      "color": "yellow"
+    }
+  ]
+}
