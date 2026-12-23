@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "0d0f83ba9821d0becca8571009c350222e4c4cb817b99c1bf511dde8660ab843",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/Tencent/rapidjson/rapidjson-1.1.0-1.20160825075905.1718.5.2.0.23.aarch64.rpm",
+  "name": "rapidjson",
+  "rpm_version": "1.1.0",
+  "release": "1.20160825075905.1718.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/Tencent/rapidjson",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
