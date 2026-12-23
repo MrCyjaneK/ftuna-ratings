@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "f93b21e7d3443dab6b1bc002155e8c43010380e7af591833df7177b748ceba3f",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/sailfishos-chum/proj/proj-debugsource-4.9.3-1.20250301093836.13.5.2.0.23.i486.rpm",
+  "name": "proj-debugsource",
+  "rpm_version": "4.9.3",
+  "release": "1.20250301093836.13.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/proj",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

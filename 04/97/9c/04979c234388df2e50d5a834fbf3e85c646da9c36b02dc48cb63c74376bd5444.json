@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "04979c234388df2e50d5a834fbf3e85c646da9c36b02dc48cb63c74376bd5444",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/sailfishos-chum/marisa/libmarisa-0.2.6-1.20250301084828.17.5.2.0.23.armv7hl.rpm",
+  "name": "libmarisa",
+  "rpm_version": "0.2.6",
+  "release": "1.20250301084828.17.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/marisa",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

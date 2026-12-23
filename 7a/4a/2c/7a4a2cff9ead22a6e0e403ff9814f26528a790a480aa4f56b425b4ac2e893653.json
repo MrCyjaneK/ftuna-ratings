@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "7a4a2cff9ead22a6e0e403ff9814f26528a790a480aa4f56b425b4ac2e893653",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/rinigus/pkg-libpostal/libpostal-debugsource-1.0.0+git1-1.20250301131003.12.5.2.0.23.i486.rpm",
+  "name": "libpostal-debugsource",
+  "rpm_version": "1.0.0+git1",
+  "release": "1.20250301131003.12.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/rinigus/pkg-libpostal",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

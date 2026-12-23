@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "ed5e25cd49f1b841d83d3588f291391ce66ea0285f8b907762fe900161b8250f",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/sailfishos-chum/jq/jq-devel-1.7.1-0.20250121145303.14.5.2.0.23.i486.rpm",
+  "name": "jq-devel",
+  "rpm_version": "1.7.1",
+  "release": "0.20250121145303.14.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/jq",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

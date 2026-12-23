@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "711c39a1b0ea2b7e5775aec57d4152a3784db292fcf191436b67c75640e62984",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/sailfishos-chum/proj/proj-debugsource-4.9.3-1.20250301093836.13.5.2.0.23.armv7hl.rpm",
+  "name": "proj-debugsource",
+  "rpm_version": "4.9.3",
+  "release": "1.20250301093836.13.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/proj",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

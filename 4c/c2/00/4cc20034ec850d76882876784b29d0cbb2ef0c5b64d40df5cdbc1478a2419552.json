@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "4cc20034ec850d76882876784b29d0cbb2ef0c5b64d40df5cdbc1478a2419552",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/sailfishos-chum/jq/jq-1.7.1-0.20250121145303.14.5.2.0.23.armv7hl.rpm",
+  "name": "jq",
+  "rpm_version": "1.7.1",
+  "release": "0.20250121145303.14.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/jq",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

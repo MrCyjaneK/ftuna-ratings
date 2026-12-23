@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "c40afdebeb76db23473940bd25ccf8a3ae2b13fe2951899187bcb30c0874cf4e",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/sailfishos-chum/libmicrohttpd/libmicrohttpd-debuginfo-0.9.77-1.20250301081211.23.5.2.0.23.armv7hl.rpm",
+  "name": "libmicrohttpd-debuginfo",
+  "rpm_version": "0.9.77",
+  "release": "1.20250301081211.23.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/libmicrohttpd",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

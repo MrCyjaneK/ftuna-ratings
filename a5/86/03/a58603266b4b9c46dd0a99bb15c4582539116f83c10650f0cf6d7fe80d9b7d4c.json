@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "a58603266b4b9c46dd0a99bb15c4582539116f83c10650f0cf6d7fe80d9b7d4c",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/sailfishos-chum/date/libdate-tz-3.0.0-4.20210322git77bd6b9.20211231175343.11.5.2.0.23.armv7hl.rpm",
+  "name": "libdate-tz",
+  "rpm_version": "3.0.0",
+  "release": "4.20210322git77bd6b9.20211231175343.11.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/date",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

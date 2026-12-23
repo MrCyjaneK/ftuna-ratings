@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "98e36c3883f47963dac1f5317e42c6c42c466725f042d97f022761d8b20be214",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/sailfishos-chum/marisa/libmarisa-tools-0.2.6-1.20250301084828.17.5.2.0.23.i486.rpm",
+  "name": "libmarisa-tools",
+  "rpm_version": "0.2.6",
+  "release": "1.20250301084828.17.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/marisa",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

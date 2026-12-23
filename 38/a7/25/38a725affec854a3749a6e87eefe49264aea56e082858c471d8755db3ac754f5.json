@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "38a725affec854a3749a6e87eefe49264aea56e082858c471d8755db3ac754f5",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/sailfishos-chum/mapnik/mapnik-devel-3.1.0-1.20240204120205.27.5.2.0.23.armv7hl.rpm",
+  "name": "mapnik-devel",
+  "rpm_version": "3.1.0",
+  "release": "1.20240204120205.27.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/mapnik",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

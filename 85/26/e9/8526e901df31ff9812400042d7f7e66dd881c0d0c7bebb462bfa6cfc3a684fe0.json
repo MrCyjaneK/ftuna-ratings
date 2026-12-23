@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "8526e901df31ff9812400042d7f7e66dd881c0d0c7bebb462bfa6cfc3a684fe0",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/sailfishos-chum/oniguruma/oniguruma-debugsource-6.9.10-1.20250121150115.5.5.2.0.23.armv7hl.rpm",
+  "name": "oniguruma-debugsource",
+  "rpm_version": "6.9.10",
+  "release": "1.20250121150115.5.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/oniguruma",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

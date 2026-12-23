@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "58d5f0e8244b4214b811be0f3a7a42e4da10a1ca866bcc3737732d2c58b282fc",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/sailfishos-chum/mapnik/mapnik-3.1.0-1.20240204120205.27.5.2.0.23.i486.rpm",
+  "name": "mapnik",
+  "rpm_version": "3.1.0",
+  "release": "1.20240204120205.27.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/mapnik",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

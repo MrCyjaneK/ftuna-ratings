@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "5b2c0bf5e30387fb5c45782f85f8fa4c5f0723571f36f4f75f53db68fabe6284",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/sailfishos-chum/date/date-debuginfo-3.0.0-4.20210322git77bd6b9.20211231175343.11.5.2.0.23.armv7hl.rpm",
+  "name": "date-debuginfo",
+  "rpm_version": "3.0.0",
+  "release": "4.20210322git77bd6b9.20211231175343.11.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/date",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

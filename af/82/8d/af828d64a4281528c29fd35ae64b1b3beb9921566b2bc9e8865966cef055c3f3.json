@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "af828d64a4281528c29fd35ae64b1b3beb9921566b2bc9e8865966cef055c3f3",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/rinigus/pkg-libpostal/libpostal-devel-1.0.0+git1-1.20250301131003.12.5.2.0.23.armv7hl.rpm",
+  "name": "libpostal-devel",
+  "rpm_version": "1.0.0+git1",
+  "release": "1.20250301131003.12.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/rinigus/pkg-libpostal",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
