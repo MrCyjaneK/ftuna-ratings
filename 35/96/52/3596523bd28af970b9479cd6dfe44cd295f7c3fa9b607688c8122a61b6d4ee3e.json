@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "3596523bd28af970b9479cd6dfe44cd295f7c3fa9b607688c8122a61b6d4ee3e",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/rinigus/pkg-maplibre-gl-native/qmaplibregl-debugsource-3.0.0-1.20250412082726.52.5.2.0.23.aarch64.rpm",
+  "name": "qmaplibregl-debugsource",
+  "rpm_version": "3.0.0",
+  "release": "1.20250412082726.52.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/rinigus/pkg-maplibre-gl-native",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

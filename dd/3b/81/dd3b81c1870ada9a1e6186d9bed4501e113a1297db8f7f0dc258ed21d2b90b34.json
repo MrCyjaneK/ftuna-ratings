@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "dd3b81c1870ada9a1e6186d9bed4501e113a1297db8f7f0dc258ed21d2b90b34",
+  "key": "chum/5.2_armv7hl/armv7hl/harbour-lappu-debuginfo-0.3.1-1.4.1.bso.armv7hl.rpm",
+  "name": "harbour-lappu-debuginfo",
+  "rpm_version": "0.3.1",
+  "release": "1.4.1.bso",
+  "arch": "armv7hl",
+  "issues": []
+}

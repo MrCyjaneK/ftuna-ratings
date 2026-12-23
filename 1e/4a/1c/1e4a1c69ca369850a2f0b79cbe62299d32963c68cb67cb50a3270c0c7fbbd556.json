@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "1e4a1c69ca369850a2f0b79cbe62299d32963c68cb67cb50a3270c0c7fbbd556",
+  "key": "chum/5.2_aarch64/aarch64/PerlMagick-7.1.2.38+obs1.0-1.19.1.bso.aarch64.rpm",
+  "name": "PerlMagick",
+  "rpm_version": "7.1.2.38+obs1.0",
+  "release": "1.19.1.bso",
+  "arch": "aarch64",
+  "issues": []
+}

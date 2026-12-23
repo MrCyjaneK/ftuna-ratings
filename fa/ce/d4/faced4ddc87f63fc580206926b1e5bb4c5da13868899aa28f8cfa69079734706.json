@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "faced4ddc87f63fc580206926b1e5bb4c5da13868899aa28f8cfa69079734706",
+  "key": "chum/5.1_i486/i486/harbour-ferry-debuginfo-0.7-1.6.1.bso.i486.rpm",
+  "name": "harbour-ferry-debuginfo",
+  "rpm_version": "0.7",
+  "release": "1.6.1.bso",
+  "arch": "i486",
+  "issues": []
+}

@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "49edd36ac02418567dd97ba588cbf0b54303f3285860e52c609e8b1675cfe51b",
+  "key": "chum/5.1_aarch64/aarch64/harbour-ferry-debuginfo-0.7-1.6.1.bso.aarch64.rpm",
+  "name": "harbour-ferry-debuginfo",
+  "rpm_version": "0.7",
+  "release": "1.6.1.bso",
+  "arch": "aarch64",
+  "issues": []
+}

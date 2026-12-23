@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "b25deaa6239cf83dcd8ec01c4e8b225ebfd431236e6949ff3e901b5fc839a18d",
+  "key": "chum/5.1_armv7hl/armv7hl/PerlMagick-7.1.2.38+obs1.0-1.19.1.bso.armv7hl.rpm",
+  "name": "PerlMagick",
+  "rpm_version": "7.1.2.38+obs1.0",
+  "release": "1.19.1.bso",
+  "arch": "armv7hl",
+  "issues": []
+}

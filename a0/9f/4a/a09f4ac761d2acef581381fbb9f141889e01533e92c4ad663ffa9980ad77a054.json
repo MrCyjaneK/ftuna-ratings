@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "a09f4ac761d2acef581381fbb9f141889e01533e92c4ad663ffa9980ad77a054",
+  "key": "chum/5.1_i486/i486/ImageMagick-7.1.2.38+obs1.0-1.19.1.bso.i486.rpm",
+  "name": "ImageMagick",
+  "rpm_version": "7.1.2.38+obs1.0",
+  "release": "1.19.1.bso",
+  "arch": "i486",
+  "issues": []
+}

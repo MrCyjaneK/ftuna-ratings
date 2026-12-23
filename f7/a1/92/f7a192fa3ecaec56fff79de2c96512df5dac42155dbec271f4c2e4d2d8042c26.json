@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "f7a192fa3ecaec56fff79de2c96512df5dac42155dbec271f4c2e4d2d8042c26",
+  "key": "chum/5.2_armv7hl/armv7hl/ImageMagick-debugsource-7.1.2.38+obs1.0-1.19.1.bso.armv7hl.rpm",
+  "name": "ImageMagick-debugsource",
+  "rpm_version": "7.1.2.38+obs1.0",
+  "release": "1.19.1.bso",
+  "arch": "armv7hl",
+  "issues": []
+}

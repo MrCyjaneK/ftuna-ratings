@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "402bddd31a3df9c9e325b4b1c17676f54d07bcf7b10d738b6beb65e9ec4cce80",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/sailfishos-chum/s2geometry/s2geometry-0.12.0-1.20260529143438.3.5.2.0.23.aarch64.rpm",
+  "name": "s2geometry",
+  "rpm_version": "0.12.0",
+  "release": "1.20260529143438.3.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/s2geometry",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

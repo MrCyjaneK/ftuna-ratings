@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "fa34bfc155cc9a3f5a8acce3268dea2c25357457c382e6b412d2db1a90796ffb",
+  "key": "chum/5.1_armv7hl/armv7hl/ImageMagick-7.1.2.38+obs1.0-1.19.1.bso.armv7hl.rpm",
+  "name": "ImageMagick",
+  "rpm_version": "7.1.2.38+obs1.0",
+  "release": "1.19.1.bso",
+  "arch": "armv7hl",
+  "issues": []
+}

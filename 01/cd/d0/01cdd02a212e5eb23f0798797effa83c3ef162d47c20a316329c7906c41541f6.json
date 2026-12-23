@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "01cdd02a212e5eb23f0798797effa83c3ef162d47c20a316329c7906c41541f6",
+  "key": "chum/5.1_i486/i486/PerlMagick-7.1.2.38+obs1.0-1.19.1.bso.i486.rpm",
+  "name": "PerlMagick",
+  "rpm_version": "7.1.2.38+obs1.0",
+  "release": "1.19.1.bso",
+  "arch": "i486",
+  "issues": []
+}

@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "f7ede3fd720149f329db86bac78df0d36cd8d622b523a4f0073ec4b62f0de0c8",
+  "key": "chum/5.1_i486/i486/ImageMagick-debuginfo-7.1.2.38+obs1.0-1.19.1.bso.i486.rpm",
+  "name": "ImageMagick-debuginfo",
+  "rpm_version": "7.1.2.38+obs1.0",
+  "release": "1.19.1.bso",
+  "arch": "i486",
+  "issues": []
+}

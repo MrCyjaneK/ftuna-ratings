@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "65e1529992feccb14d661d43203782425eb5e1a1a0318e961b0a1398ca3e2ac9",
+  "key": "chum/5.2_i486/i486/harbour-lappu-debuginfo-0.3.1-1.4.1.bso.i486.rpm",
+  "name": "harbour-lappu-debuginfo",
+  "rpm_version": "0.3.1",
+  "release": "1.4.1.bso",
+  "arch": "i486",
+  "issues": []
+}

@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "940dd6312b9ddb8fe9fadfc5462f449dfa611d277f75e0a4748b2cff40a86728",
+  "key": "chum/5.2_aarch64/aarch64/ImageMagick-devel-7.1.2.38+obs1.0-1.19.1.bso.aarch64.rpm",
+  "name": "ImageMagick-devel",
+  "rpm_version": "7.1.2.38+obs1.0",
+  "release": "1.19.1.bso",
+  "arch": "aarch64",
+  "issues": []
+}

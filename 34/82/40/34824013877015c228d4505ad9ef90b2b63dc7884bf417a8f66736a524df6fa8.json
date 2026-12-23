@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "34824013877015c228d4505ad9ef90b2b63dc7884bf417a8f66736a524df6fa8",
+  "key": "chum/5.1_aarch64/aarch64/ImageMagick-debugsource-7.1.2.38+obs1.0-1.19.1.bso.aarch64.rpm",
+  "name": "ImageMagick-debugsource",
+  "rpm_version": "7.1.2.38+obs1.0",
+  "release": "1.19.1.bso",
+  "arch": "aarch64",
+  "issues": []
+}

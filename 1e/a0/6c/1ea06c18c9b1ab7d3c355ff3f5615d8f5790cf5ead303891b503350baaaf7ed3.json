@@ -1,0 +1,32 @@
+{
+  "version": 7,
+  "sha256": "1ea06c18c9b1ab7d3c355ff3f5615d8f5790cf5ead303891b503350baaaf7ed3",
+  "key": "chum/5.1_aarch64/aarch64/harbour-lappu-0.3.1-1.4.1.bso.aarch64.rpm",
+  "name": "harbour-lappu",
+  "rpm_version": "0.3.1",
+  "release": "1.4.1.bso",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/harbour-lappu.desktop",
+      "code": "sailjail.permission",
+      "detail": "Internet",
+      "color": "gray"
+    },
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/harbour-lappu.desktop",
+      "code": "sailjail.permission",
+      "detail": "Secrets",
+      "color": "gray"
+    },
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/harbour-lappu.desktop",
+      "code": "sailjail.permission",
+      "detail": "WebView",
+      "color": "gray"
+    }
+  ]
+}
