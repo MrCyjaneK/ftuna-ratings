@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "1a6cab56fb0858a27226dd2a94736822d1bc3b262e87d2077a5966ee9d89f718",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/rinigus/osmscout-server/harbour-osmscout-server-debuginfo-3.1.7-1.20261223181155.1732.5.2.0.23.aarch64.rpm",
+  "name": "harbour-osmscout-server-debuginfo",
+  "rpm_version": "3.1.7",
+  "release": "1.20261223181155.1732.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/rinigus/osmscout-server",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
