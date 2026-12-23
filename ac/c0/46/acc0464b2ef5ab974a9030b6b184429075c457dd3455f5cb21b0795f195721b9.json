@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "acc0464b2ef5ab974a9030b6b184429075c457dd3455f5cb21b0795f195721b9",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/sailfishos-chum/kyotocabinet/libkyotocabinet-debugsource-1.2.77-1.20220102162617.3.5.2.0.23.i486.rpm",
+  "name": "libkyotocabinet-debugsource",
+  "rpm_version": "1.2.77",
+  "release": "1.20220102162617.3.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/kyotocabinet",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

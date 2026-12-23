@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "ba76c3c6e2ea987c5b4328a94c1851d087f1c8cf8366bcd6126af2f004bf4e12",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/sailfishos-chum/kyotocabinet/libkyotocabinet-tools-1.2.77-1.20220102162617.3.5.2.0.23.armv7hl.rpm",
+  "name": "libkyotocabinet-tools",
+  "rpm_version": "1.2.77",
+  "release": "1.20220102162617.3.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/sailfishos-chum/kyotocabinet",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

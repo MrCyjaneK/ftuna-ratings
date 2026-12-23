@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "b1c0d9a19fac66bcb3e492619d8f9a0a8439fc73463261077292a69cfca4b203",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/rinigus/osmscout-server/harbour-osmscout-server-debugsource-3.1.7-1.20260826192219.1729.5.2.0.23.i486.rpm",
+  "name": "harbour-osmscout-server-debugsource",
+  "rpm_version": "3.1.7",
+  "release": "1.20260826192219.1729.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/rinigus/osmscout-server",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

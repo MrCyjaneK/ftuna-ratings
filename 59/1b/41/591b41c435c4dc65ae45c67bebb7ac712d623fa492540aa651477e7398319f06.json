@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "591b41c435c4dc65ae45c67bebb7ac712d623fa492540aa651477e7398319f06",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/rinigus/pkg-valhalla-lite/valhalla-lite-debuginfo-3.4.0-1.20260823112107.96.5.2.0.23.i486.rpm",
+  "name": "valhalla-lite-debuginfo",
+  "rpm_version": "3.4.0",
+  "release": "1.20260823112107.96.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/rinigus/pkg-valhalla-lite",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
