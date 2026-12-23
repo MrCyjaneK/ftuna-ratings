@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "91575f5a9fa5a0457f8d8ab2882f5ae266c9163459e446f69af0ac5dec83d1e5",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/rinigus/pkg-valhalla-lite/valhalla-lite-tools-3.9.3-1.20261223164834.97.5.2.0.23.aarch64.rpm",
+  "name": "valhalla-lite-tools",
+  "rpm_version": "3.9.3",
+  "release": "1.20261223164834.97.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/rinigus/pkg-valhalla-lite",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
