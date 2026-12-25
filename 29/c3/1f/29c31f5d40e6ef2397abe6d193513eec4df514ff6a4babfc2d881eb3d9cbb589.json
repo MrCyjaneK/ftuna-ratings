@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "29c31f5d40e6ef2397abe6d193513eec4df514ff6a4babfc2d881eb3d9cbb589",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/Tencent/rapidjson/rapidjson-devel-1.1.0-1.20160825075905.1718.5.2.0.23.i486.rpm",
+  "name": "rapidjson-devel",
+  "rpm_version": "1.1.0",
+  "release": "1.20160825075905.1718.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/Tencent/rapidjson",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

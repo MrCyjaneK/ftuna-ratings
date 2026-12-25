@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "c33dbec413c7678b85573697ac4cea08e79a9972e2cac4002c263b30ff51d375",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/Tencent/rapidjson/rapidjson-1.1.0-1.20160825075905.1718.5.2.0.23.armv7hl.rpm",
+  "name": "rapidjson",
+  "rpm_version": "1.1.0",
+  "release": "1.20160825075905.1718.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/Tencent/rapidjson",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
