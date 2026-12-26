@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "8b9cc5c1a7952fe89dbe0632f3313111651aaa15b0a27d894799398b50d5537c",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/mrcyjanek/cargadgetd_app_maps/cargadgetd-plugin-maps-debugsource-0.0.1-1.20261225235905.9.5.2.0.23.aarch64.rpm",
+  "name": "cargadgetd-plugin-maps-debugsource",
+  "rpm_version": "0.0.1",
+  "release": "1.20261225235905.9.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/cargadgetd_app_maps",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
