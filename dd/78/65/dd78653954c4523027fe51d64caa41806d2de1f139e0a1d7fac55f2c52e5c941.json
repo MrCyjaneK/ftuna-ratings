@@ -1,0 +1,25 @@
+{
+  "version": 7,
+  "sha256": "dd78653954c4523027fe51d64caa41806d2de1f139e0a1d7fac55f2c52e5c941",
+  "key": "repo/ftuna-oss/5.2.0.23/aarch64/github.com/mrcyjanek/ftuna_rust_empty_repo/rust-1.101.0-0.20261225215133.1.5.2.0.23.aarch64.rpm",
+  "name": "rust",
+  "rpm_version": "1.101.0",
+  "release": "0.20261225215133.1.5.2.0.23",
+  "arch": "aarch64",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/ftuna_rust_empty_repo",
+      "code": "ftuna.built",
+      "detail": "online",
+      "color": "red"
+    },
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/ftuna_rust_empty_repo",
+      "code": "ftuna.network",
+      "detail": "online",
+      "color": "red"
+    }
+  ]
+}

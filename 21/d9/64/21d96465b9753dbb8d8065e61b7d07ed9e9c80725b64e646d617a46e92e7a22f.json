@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "21d96465b9753dbb8d8065e61b7d07ed9e9c80725b64e646d617a46e92e7a22f",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/rinigus/pure-maps/harbour-pure-maps-debugsource-4.0.0-1.20261223144947.2938.5.2.0.23.armv7hl.rpm",
+  "name": "harbour-pure-maps-debugsource",
+  "rpm_version": "4.0.0",
+  "release": "1.20261223144947.2938.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/rinigus/pure-maps",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

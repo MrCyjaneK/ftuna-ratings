@@ -1,0 +1,25 @@
+{
+  "version": 7,
+  "sha256": "935420468df43a81f69be6c8629bf10e9acdb3c57b2d1e3a7ea5b142c6e5aee1",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/mrcyjanek/sfos_orangeflex/harbour-orangeflex-0.1-1.20261223174433.2.5.2.0.23.armv7hl.rpm",
+  "name": "harbour-orangeflex",
+  "rpm_version": "0.1",
+  "release": "1.20261223174433.2.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "sailjail",
+      "path": "/usr/share/applications/harbour-orangeflex.desktop",
+      "code": "sailjail.permission",
+      "detail": "Internet",
+      "color": "gray"
+    },
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/sfos_orangeflex",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

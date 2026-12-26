@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "855bcbff395140e44f90a4e0607a754350978606b3c420dcc1b5bd8410149960",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/rinigus/osmscout-server/harbour-osmscout-server-debuginfo-3.1.7-1.20261223181155.1732.5.2.0.23.armv7hl.rpm",
+  "name": "harbour-osmscout-server-debuginfo",
+  "rpm_version": "3.1.7",
+  "release": "1.20261223181155.1732.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/rinigus/osmscout-server",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

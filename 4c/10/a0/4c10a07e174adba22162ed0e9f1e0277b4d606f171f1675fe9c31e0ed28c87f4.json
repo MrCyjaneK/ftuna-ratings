@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "4c10a07e174adba22162ed0e9f1e0277b4d606f171f1675fe9c31e0ed28c87f4",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/rinigus/pkg-valhalla-lite/valhalla-lite-debugsource-3.9.3-1.20261223164834.97.5.2.0.23.armv7hl.rpm",
+  "name": "valhalla-lite-debugsource",
+  "rpm_version": "3.9.3",
+  "release": "1.20261223164834.97.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/rinigus/pkg-valhalla-lite",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "eebba0c0dfd5e3c3de2ac813f42f14c692a5cab93c9a0482b4cddffeebc7e854",
+  "key": "repo/ftuna-oss/5.2.0.23/i486/github.com/mrcyjanek/sfos_orangeflex/harbour-orangeflex-debugsource-0.1-1.20261223174433.2.5.2.0.23.i486.rpm",
+  "name": "harbour-orangeflex-debugsource",
+  "rpm_version": "0.1",
+  "release": "1.20261223174433.2.5.2.0.23",
+  "arch": "i486",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/sfos_orangeflex",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
