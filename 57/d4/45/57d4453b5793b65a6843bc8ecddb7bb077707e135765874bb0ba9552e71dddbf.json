@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "sha256": "57d4453b5793b65a6843bc8ecddb7bb077707e135765874bb0ba9552e71dddbf",
+  "key": "chum/5.1_aarch64/aarch64/harbour-sailcast-debugsource-1.8.1-1.4.1.bso.aarch64.rpm",
+  "name": "harbour-sailcast-debugsource",
+  "rpm_version": "1.8.1",
+  "release": "1.4.1.bso",
+  "arch": "aarch64",
+  "issues": []
+}
