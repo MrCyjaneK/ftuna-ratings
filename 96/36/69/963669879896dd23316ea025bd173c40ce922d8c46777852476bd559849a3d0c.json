@@ -1,0 +1,18 @@
+{
+  "version": 7,
+  "sha256": "963669879896dd23316ea025bd173c40ce922d8c46777852476bd559849a3d0c",
+  "key": "repo/ftuna-oss/5.2.0.23/armv7hl/github.com/mrcyjanek/cargadgetd_app_maps/cargadgetd-plugin-maps-debuginfo-0.0.1-1.20261227164735.10.5.2.0.23.armv7hl.rpm",
+  "name": "cargadgetd-plugin-maps-debuginfo",
+  "rpm_version": "0.0.1",
+  "release": "1.20261227164735.10.5.2.0.23",
+  "arch": "armv7hl",
+  "issues": [
+    {
+      "module": "ftuna",
+      "path": "github.com/mrcyjanek/cargadgetd_app_maps",
+      "code": "ftuna.built",
+      "detail": "clean",
+      "color": "green"
+    }
+  ]
+}
